@@ -6,120 +6,188 @@
   "chapters": [
     {
       "n": 1,
-      "audio_url": "audio/ja/the-book-which-tells-the-truth/c1.mp3?v=dbe6b776ddfe",
+      "audio_url": "audio/ja/the-book-which-tells-the-truth/c1.mp3?v=d9b48b0d33c2",
       "timing_url": "audio/ja/the-book-which-tells-the-truth/c1.timing.json",
-      "duration_seconds": 950.151,
+      "duration_seconds": 951.281,
       "paragraph_count": 65,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ja/the-book-which-tells-the-truth/c1.opus?v=ceb650caafb4"
+          "url": "audio/ja/the-book-which-tells-the-truth/c1.opus?v=094c016e1666"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/ja/the-book-which-tells-the-truth/c1.mp3?v=dbe6b776ddfe"
+          "url": "audio/ja/the-book-which-tells-the-truth/c1.mp3?v=d9b48b0d33c2"
         }
       ],
-      "title": "出会い",
-      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c1.ambient.opus?v=dd3579aff9b1"
+      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c1.ambient.opus?v=dd3579aff9b1",
+      "title": "出会い"
     },
     {
       "n": 2,
-      "audio_url": "audio/ja/the-book-which-tells-the-truth/c2.opus?v=184ba3394b02",
+      "audio_url": "audio/ja/the-book-which-tells-the-truth/c2.opus?v=77eb558f2f23",
       "timing_url": "audio/ja/the-book-which-tells-the-truth/c2.timing.json",
-      "duration_seconds": 1667.172,
-      "paragraph_count": 91,
+      "duration_seconds": 1675.524,
+      "paragraph_count": 90,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ja/the-book-which-tells-the-truth/c2.opus?v=184ba3394b02"
+          "url": "audio/ja/the-book-which-tells-the-truth/c2.opus?v=77eb558f2f23"
         }
       ],
+      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c2.ambient.opus?v=d2e1671902b4",
       "title": "真実",
-      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c2.ambient.opus?v=d2e1671902b4"
+      "cites": {
+        "audio_url": "audio/ja/the-book-which-tells-the-truth/c2.cites.opus?v=828f980f37ea",
+        "timing_url": "audio/ja/the-book-which-tells-the-truth/c2.cites.timing.json",
+        "duration_seconds": 1796.264,
+        "paragraph_count": 90,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ja/the-book-which-tells-the-truth/c2.cites.opus?v=828f980f37ea"
+          }
+        ]
+      }
     },
     {
       "n": 3,
-      "audio_url": "audio/ja/the-book-which-tells-the-truth/c3.opus?v=0aaee54312a8",
+      "audio_url": "audio/ja/the-book-which-tells-the-truth/c3.opus?v=d65bb7d7d687",
       "timing_url": "audio/ja/the-book-which-tells-the-truth/c3.timing.json",
-      "duration_seconds": 3982.04,
-      "paragraph_count": 301,
+      "duration_seconds": 3875.146,
+      "paragraph_count": 290,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ja/the-book-which-tells-the-truth/c3.opus?v=0aaee54312a8"
+          "url": "audio/ja/the-book-which-tells-the-truth/c3.opus?v=d65bb7d7d687"
         }
       ],
+      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c3.ambient.opus?v=79dc8cc388e5",
       "title": "選ばれた者たちの監視",
-      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c3.ambient.opus?v=79dc8cc388e5"
+      "cites": {
+        "audio_url": "audio/ja/the-book-which-tells-the-truth/c3.cites.opus?v=4ebb4f1c30f1",
+        "timing_url": "audio/ja/the-book-which-tells-the-truth/c3.cites.timing.json",
+        "duration_seconds": 4323.8,
+        "paragraph_count": 290,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ja/the-book-which-tells-the-truth/c3.cites.opus?v=4ebb4f1c30f1"
+          }
+        ]
+      }
     },
     {
       "n": 4,
-      "audio_url": "audio/ja/the-book-which-tells-the-truth/c4.mp3?v=9553a7b48cbf",
+      "audio_url": "audio/ja/the-book-which-tells-the-truth/c4.mp3?v=9edd61ab1143",
       "timing_url": "audio/ja/the-book-which-tells-the-truth/c4.timing.json",
-      "duration_seconds": 1503.598,
-      "paragraph_count": 118,
+      "duration_seconds": 1475.141,
+      "paragraph_count": 115,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ja/the-book-which-tells-the-truth/c4.opus?v=8afe240bdfe9"
+          "url": "audio/ja/the-book-which-tells-the-truth/c4.opus?v=56155d7490e0"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/ja/the-book-which-tells-the-truth/c4.mp3?v=9553a7b48cbf"
+          "url": "audio/ja/the-book-which-tells-the-truth/c4.mp3?v=9edd61ab1143"
         }
       ],
+      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c4.ambient.opus?v=46798aff712e",
       "title": "キリストの有用性",
-      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c4.ambient.opus?v=46798aff712e"
+      "cites": {
+        "audio_url": "audio/ja/the-book-which-tells-the-truth/c4.cites.mp3?v=f8a70c1d8275",
+        "timing_url": "audio/ja/the-book-which-tells-the-truth/c4.cites.timing.json",
+        "duration_seconds": 1607.674,
+        "paragraph_count": 115,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ja/the-book-which-tells-the-truth/c4.cites.opus?v=2cf2ab0ff47c"
+          },
+          {
+            "type": "audio/mpeg",
+            "url": "audio/ja/the-book-which-tells-the-truth/c4.cites.mp3?v=f8a70c1d8275"
+          }
+        ]
+      }
     },
     {
       "n": 5,
-      "audio_url": "audio/ja/the-book-which-tells-the-truth/c5.opus?v=b1e2c2fae0a1",
+      "audio_url": "audio/ja/the-book-which-tells-the-truth/c5.opus?v=d8535bd90c8c",
       "timing_url": "audio/ja/the-book-which-tells-the-truth/c5.timing.json",
-      "duration_seconds": 1834.862,
-      "paragraph_count": 67,
+      "duration_seconds": 1827.101,
+      "paragraph_count": 62,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ja/the-book-which-tells-the-truth/c5.opus?v=b1e2c2fae0a1"
+          "url": "audio/ja/the-book-which-tells-the-truth/c5.opus?v=d8535bd90c8c"
         }
       ],
+      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c5.ambient.opus?v=c45dbd43c16d",
       "title": "世界の終わり",
-      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c5.ambient.opus?v=c45dbd43c16d"
+      "cites": {
+        "audio_url": "audio/ja/the-book-which-tells-the-truth/c5.cites.opus?v=0039ca602fb7",
+        "timing_url": "audio/ja/the-book-which-tells-the-truth/c5.cites.timing.json",
+        "duration_seconds": 1893.806,
+        "paragraph_count": 62,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ja/the-book-which-tells-the-truth/c5.cites.opus?v=0039ca602fb7"
+          }
+        ]
+      }
     },
     {
       "n": 6,
-      "audio_url": "audio/ja/the-book-which-tells-the-truth/c6.mp3?v=54700edb5c50",
+      "audio_url": "audio/ja/the-book-which-tells-the-truth/c6.mp3?v=0dee42ba682c",
       "timing_url": "audio/ja/the-book-which-tells-the-truth/c6.timing.json",
-      "duration_seconds": 1167.707,
-      "paragraph_count": 29,
+      "duration_seconds": 1172.37,
+      "paragraph_count": 27,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ja/the-book-which-tells-the-truth/c6.opus?v=8169ed8938f4"
+          "url": "audio/ja/the-book-which-tells-the-truth/c6.opus?v=211697b256ff"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/ja/the-book-which-tells-the-truth/c6.mp3?v=54700edb5c50"
+          "url": "audio/ja/the-book-which-tells-the-truth/c6.mp3?v=0dee42ba682c"
         }
       ],
+      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c6.ambient.opus?v=440cc6ff5f42",
       "title": "新たな戒め",
-      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c6.ambient.opus?v=440cc6ff5f42"
+      "cites": {
+        "audio_url": "audio/ja/the-book-which-tells-the-truth/c6.cites.mp3?v=4012bcaedd94",
+        "timing_url": "audio/ja/the-book-which-tells-the-truth/c6.cites.timing.json",
+        "duration_seconds": 1178.487,
+        "paragraph_count": 27,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ja/the-book-which-tells-the-truth/c6.cites.opus?v=2e6b0bddad38"
+          },
+          {
+            "type": "audio/mpeg",
+            "url": "audio/ja/the-book-which-tells-the-truth/c6.cites.mp3?v=4012bcaedd94"
+          }
+        ]
+      }
     },
     {
       "n": 7,
-      "audio_url": "audio/ja/the-book-which-tells-the-truth/c7.opus?v=edd769f8cd49",
+      "audio_url": "audio/ja/the-book-which-tells-the-truth/c7.opus?v=06d118171f06",
       "timing_url": "audio/ja/the-book-which-tells-the-truth/c7.timing.json",
-      "duration_seconds": 1948.261,
+      "duration_seconds": 1964.04,
       "paragraph_count": 83,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ja/the-book-which-tells-the-truth/c7.opus?v=edd769f8cd49"
+          "url": "audio/ja/the-book-which-tells-the-truth/c7.opus?v=06d118171f06"
         }
       ],
-      "title": "エロヒム",
-      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c7.ambient.opus?v=fbcb457527cf"
+      "ambient_url": "audio/ja/the-book-which-tells-the-truth/c7.ambient.opus?v=fbcb457527cf",
+      "title": "エロヒム"
     }
   ]
 }

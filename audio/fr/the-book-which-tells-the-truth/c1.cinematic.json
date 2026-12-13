@@ -2,7 +2,7 @@
   "book": "the-book-which-tells-the-truth",
   "lang": "fr",
   "chapter": 1,
-  "duration_seconds": 853.869,
+  "duration_seconds": 853.097,
   "scene_count": 9,
   "caption_count": 156,
   "scenes": [
@@ -45,19 +45,19 @@
     {
       "scene": "vessel-interior",
       "start": 543.28,
-      "end": 622.726,
+      "end": 624.898,
       "image": "vessel-interior"
     },
     {
       "scene": "vessel-conversation",
-      "start": 622.726,
-      "end": 809.137,
+      "start": 624.898,
+      "end": 808.365,
       "image": "vessel-conversation"
     },
     {
       "scene": "craft-departs",
-      "start": 809.137,
-      "end": 853.869,
+      "start": 808.365,
+      "end": 853.097,
       "image": "craft-departs"
     }
   ],
@@ -5778,7 +5778,7 @@
           "end": 468.958
         }
       ],
-      "speaker": "Narrator",
+      "speaker": "Raël",
       "kind": "body",
       "paragraph": 27
     },
@@ -6913,9 +6913,9 @@
       "paragraph": 40
     },
     {
-      "text": "Je le suivis et montais par le petit escalier situé sous l’engin.",
+      "text": "Je le suivis et montai par le petit escalier situé sous l’engin.",
       "start": 543.28,
-      "end": 546.786,
+      "end": 547.158,
       "words": [
         {
           "w": "Je",
@@ -6924,58 +6924,58 @@
         },
         {
           "w": "le",
-          "start": 543.477,
+          "start": 543.466,
           "end": 543.547
         },
         {
           "w": "suivis",
-          "start": 543.582,
-          "end": 544.011
+          "start": 543.593,
+          "end": 544.069
         },
         {
           "w": "et",
-          "start": 544.337,
-          "end": 544.499
+          "start": 544.743,
+          "end": 544.871
         },
         {
-          "w": "montais",
-          "start": 544.534,
-          "end": 544.824
+          "w": "montai",
+          "start": 544.905,
+          "end": 545.172
         },
         {
           "w": "par",
-          "start": 544.847,
-          "end": 544.963
-        },
-        {
-          "w": "le",
-          "start": 544.998,
-          "end": 545.056
-        },
-        {
-          "w": "petit",
-          "start": 545.103,
+          "start": 545.219,
           "end": 545.347
         },
         {
+          "w": "le",
+          "start": 545.381,
+          "end": 545.439
+        },
+        {
+          "w": "petit",
+          "start": 545.474,
+          "end": 545.718
+        },
+        {
           "w": "escalier",
-          "start": 545.405,
-          "end": 545.811
+          "start": 545.776,
+          "end": 546.159
         },
         {
           "w": "situé",
-          "start": 545.857,
-          "end": 546.148
+          "start": 546.194,
+          "end": 546.484
         },
         {
           "w": "sous",
-          "start": 546.194,
-          "end": 546.322
+          "start": 546.519,
+          "end": 546.647
         },
         {
           "w": "l’engin.",
-          "start": 546.345,
-          "end": 546.786
+          "start": 546.67,
+          "end": 547.158
         }
       ],
       "speaker": "Narrator",
@@ -6984,108 +6984,108 @@
     },
     {
       "text": "A voir de plus près, cela ressemblait un peu à une cloche aplatie dont le dessous serait plein et bombé.",
-      "start": 547.39,
-      "end": 554.704,
+      "start": 547.936,
+      "end": 556.852,
       "words": [
         {
           "w": "A",
-          "start": 547.39,
-          "end": 547.46
+          "start": 547.936,
+          "end": 548.005
         },
         {
           "w": "voir",
-          "start": 547.541,
-          "end": 547.854
+          "start": 548.075,
+          "end": 548.261
         },
         {
           "w": "de",
-          "start": 547.924,
-          "end": 547.994
+          "start": 548.319,
+          "end": 548.388
         },
         {
           "w": "plus",
-          "start": 548.04,
-          "end": 548.203
+          "start": 548.435,
+          "end": 548.586
         },
         {
           "w": "près,",
-          "start": 548.226,
-          "end": 548.713
+          "start": 548.609,
+          "end": 549.12
         },
         {
           "w": "cela",
-          "start": 549.155,
-          "end": 549.387
+          "start": 549.793,
+          "end": 550.002
         },
         {
           "w": "ressemblait",
-          "start": 549.445,
-          "end": 550.165
+          "start": 550.06,
+          "end": 550.501
         },
         {
           "w": "un",
-          "start": 550.339,
-          "end": 550.49
+          "start": 550.559,
+          "end": 550.676
         },
         {
           "w": "peu",
-          "start": 550.559,
-          "end": 550.768
+          "start": 550.745,
+          "end": 550.966
         },
         {
           "w": "à",
-          "start": 550.826,
-          "end": 550.85
+          "start": 551.755,
+          "end": 551.825
         },
         {
           "w": "une",
-          "start": 550.931,
-          "end": 551.035
+          "start": 551.929,
+          "end": 552.046
         },
         {
           "w": "cloche",
-          "start": 551.059,
-          "end": 551.372
+          "start": 552.08,
+          "end": 552.405
         },
         {
           "w": "aplatie",
-          "start": 551.43,
-          "end": 552.104
+          "start": 552.463,
+          "end": 553.125
         },
         {
           "w": "dont",
-          "start": 552.429,
-          "end": 552.614
+          "start": 553.706,
+          "end": 553.892
         },
         {
           "w": "le",
-          "start": 552.638,
-          "end": 552.707
+          "start": 553.926,
+          "end": 553.996
         },
         {
           "w": "dessous",
-          "start": 552.765,
-          "end": 553.16
+          "start": 554.054,
+          "end": 554.553
         },
         {
           "w": "serait",
-          "start": 553.183,
-          "end": 553.497
+          "start": 554.971,
+          "end": 555.285
         },
         {
           "w": "plein",
-          "start": 553.543,
-          "end": 553.845
+          "start": 555.308,
+          "end": 555.563
         },
         {
           "w": "et",
-          "start": 553.926,
-          "end": 554.066
+          "start": 556.144,
+          "end": 556.283
         },
         {
           "w": "bombé.",
-          "start": 554.1,
-          "end": 554.704
+          "start": 556.306,
+          "end": 556.852
         }
       ],
       "speaker": "Narrator",
@@ -7094,113 +7094,113 @@
     },
     {
       "text": "Il y avait à l’intérieur deux fauteuils face à face et la température était douce sans que la porte soit fermée.",
-      "start": 555.656,
-      "end": 563.54,
+      "start": 557.642,
+      "end": 565.188,
       "words": [
         {
           "w": "Il",
-          "start": 555.656,
-          "end": 555.83
+          "start": 557.642,
+          "end": 557.816
         },
         {
           "w": "y",
-          "start": 555.912,
-          "end": 555.935
+          "start": 557.897,
+          "end": 557.92
         },
         {
           "w": "avait",
-          "start": 555.981,
-          "end": 556.33
+          "start": 557.967,
+          "end": 558.176
         },
         {
           "w": "à",
-          "start": 556.388,
-          "end": 556.422
+          "start": 558.21,
+          "end": 558.234
         },
         {
           "w": "l’intérieur",
-          "start": 556.457,
-          "end": 557.073
+          "start": 558.268,
+          "end": 558.837
         },
         {
           "w": "deux",
-          "start": 557.514,
-          "end": 557.723
+          "start": 559.337,
+          "end": 559.522
         },
         {
           "w": "fauteuils",
-          "start": 557.769,
-          "end": 558.361
+          "start": 559.569,
+          "end": 560.091
         },
         {
           "w": "face",
-          "start": 558.605,
-          "end": 558.93
+          "start": 560.3,
+          "end": 560.567
         },
         {
           "w": "à",
-          "start": 558.965,
-          "end": 558.988
+          "start": 560.602,
+          "end": 560.625
         },
         {
           "w": "face",
-          "start": 559.058,
-          "end": 559.569
+          "start": 560.695,
+          "end": 561.252
         },
         {
           "w": "et",
-          "start": 559.952,
-          "end": 560.103
+          "start": 561.74,
+          "end": 561.891
         },
         {
           "w": "la",
-          "start": 560.138,
-          "end": 560.208
+          "start": 561.926,
+          "end": 561.984
         },
         {
           "w": "température",
-          "start": 560.266,
-          "end": 560.916
+          "start": 562.042,
+          "end": 562.657
         },
         {
           "w": "était",
-          "start": 560.939,
-          "end": 561.113
+          "start": 562.68,
+          "end": 562.831
         },
         {
           "w": "douce",
-          "start": 561.148,
-          "end": 561.764
+          "start": 562.866,
+          "end": 563.377
         },
         {
           "w": "sans",
-          "start": 562.089,
-          "end": 562.344
+          "start": 563.749,
+          "end": 563.946
         },
         {
           "w": "que",
-          "start": 562.367,
-          "end": 562.449
+          "start": 563.969,
+          "end": 564.05
         },
         {
           "w": "la",
-          "start": 562.495,
-          "end": 562.553
+          "start": 564.085,
+          "end": 564.155
         },
         {
           "w": "porte",
-          "start": 562.611,
-          "end": 562.867
+          "start": 564.225,
+          "end": 564.503
         },
         {
           "w": "soit",
-          "start": 562.913,
-          "end": 563.064
+          "start": 564.538,
+          "end": 564.689
         },
         {
           "w": "fermée.",
-          "start": 563.075,
-          "end": 563.54
+          "start": 564.712,
+          "end": 565.188
         }
       ],
       "speaker": "Narrator",
@@ -7209,78 +7209,78 @@
     },
     {
       "text": "Il n’y avait pas de lampe mais une lumière naturelle qui venait de partout.",
-      "start": 564.353,
-      "end": 568.962,
+      "start": 565.978,
+      "end": 571.121,
       "words": [
         {
           "w": "Il",
-          "start": 564.353,
-          "end": 564.457
+          "start": 565.978,
+          "end": 566.094
         },
         {
           "w": "n’y",
-          "start": 564.492,
-          "end": 564.573
+          "start": 566.117,
+          "end": 566.198
         },
         {
           "w": "avait",
-          "start": 564.596,
-          "end": 564.782
+          "start": 566.221,
+          "end": 566.384
         },
         {
           "w": "pas",
-          "start": 564.817,
-          "end": 564.956
+          "start": 566.419,
+          "end": 566.581
         },
         {
           "w": "de",
-          "start": 564.98,
-          "end": 565.049
+          "start": 566.616,
+          "end": 566.686
         },
         {
           "w": "lampe",
-          "start": 565.119,
-          "end": 565.653
+          "start": 566.767,
+          "end": 567.348
         },
         {
           "w": "mais",
-          "start": 565.978,
-          "end": 566.164
+          "start": 567.847,
+          "end": 568.009
         },
         {
           "w": "une",
-          "start": 566.21,
-          "end": 566.315
+          "start": 568.067,
+          "end": 568.184
         },
         {
           "w": "lumière",
-          "start": 566.338,
-          "end": 566.779
+          "start": 568.207,
+          "end": 568.613
         },
         {
           "w": "naturelle",
-          "start": 566.826,
-          "end": 567.511
+          "start": 568.648,
+          "end": 569.461
         },
         {
           "w": "qui",
-          "start": 567.894,
-          "end": 568.033
+          "start": 569.96,
+          "end": 570.099
         },
         {
           "w": "venait",
-          "start": 568.079,
-          "end": 568.323
+          "start": 570.157,
+          "end": 570.413
         },
         {
           "w": "de",
-          "start": 568.358,
-          "end": 568.416
+          "start": 570.447,
+          "end": 570.517
         },
         {
           "w": "partout.",
-          "start": 568.463,
-          "end": 568.962
+          "start": 570.575,
+          "end": 571.121
         }
       ],
       "speaker": "Narrator",
@@ -7289,68 +7289,68 @@
     },
     {
       "text": "Il n’y avait aucun instrument de bord rappelant une cabine de pilotage.",
-      "start": 569.774,
-      "end": 575.626,
+      "start": 572.375,
+      "end": 577.123,
       "words": [
         {
           "w": "Il",
-          "start": 569.774,
-          "end": 569.914
+          "start": 572.375,
+          "end": 572.537
         },
         {
           "w": "n’y",
-          "start": 569.983,
-          "end": 570.1
+          "start": 572.595,
+          "end": 572.711
         },
         {
           "w": "avait",
-          "start": 570.134,
-          "end": 570.552
+          "start": 572.735,
+          "end": 573.025
         },
         {
           "w": "aucun",
-          "start": 571.063,
-          "end": 571.586
+          "start": 573.071,
+          "end": 573.466
         },
         {
           "w": "instrument",
-          "start": 571.655,
-          "end": 572.178
+          "start": 573.524,
+          "end": 573.942
         },
         {
           "w": "de",
-          "start": 572.224,
-          "end": 572.294
+          "start": 573.965,
+          "end": 574.035
         },
         {
           "w": "bord",
-          "start": 572.352,
-          "end": 572.758
+          "start": 574.081,
+          "end": 574.511
         },
         {
           "w": "rappelant",
-          "start": 573.281,
-          "end": 573.896
+          "start": 575.091,
+          "end": 575.614
         },
         {
           "w": "une",
-          "start": 574.279,
-          "end": 574.442
+          "start": 575.684,
+          "end": 575.811
         },
         {
           "w": "cabine",
-          "start": 574.465,
-          "end": 574.755
+          "start": 575.835,
+          "end": 576.183
         },
         {
           "w": "de",
-          "start": 574.778,
-          "end": 574.836
+          "start": 576.206,
+          "end": 576.276
         },
         {
           "w": "pilotage.",
-          "start": 574.871,
-          "end": 575.626
+          "start": 576.322,
+          "end": 577.123
         }
       ],
       "speaker": "Narrator",
@@ -7359,63 +7359,63 @@
     },
     {
       "text": "Le plancher était fait d’un alliage étincelant et un peu bleuté.",
-      "start": 576.439,
-      "end": 581.071,
+      "start": 578.04,
+      "end": 582.963,
       "words": [
         {
           "w": "Le",
-          "start": 576.439,
-          "end": 576.555
+          "start": 578.04,
+          "end": 578.18
         },
         {
           "w": "plancher",
-          "start": 576.59,
-          "end": 577.031
+          "start": 578.203,
+          "end": 578.714
         },
         {
           "w": "était",
-          "start": 577.542,
-          "end": 577.82
+          "start": 579.387,
+          "end": 579.677
         },
         {
           "w": "fait",
-          "start": 577.878,
-          "end": 578.018
+          "start": 579.724,
+          "end": 579.91
         },
         {
           "w": "d’un",
-          "start": 578.053,
-          "end": 578.169
+          "start": 579.933,
+          "end": 580.049
         },
         {
           "w": "alliage",
-          "start": 578.239,
-          "end": 578.738
+          "start": 580.13,
+          "end": 580.56
         },
         {
           "w": "étincelant",
-          "start": 578.819,
-          "end": 579.446
+          "start": 580.618,
+          "end": 581.268
         },
         {
           "w": "et",
-          "start": 580.038,
-          "end": 580.177
+          "start": 581.942,
+          "end": 582.104
         },
         {
           "w": "un",
-          "start": 580.236,
-          "end": 580.282
+          "start": 582.151,
+          "end": 582.197
         },
         {
           "w": "peu",
-          "start": 580.34,
-          "end": 580.456
+          "start": 582.243,
+          "end": 582.36
         },
         {
           "w": "bleuté.",
-          "start": 580.491,
-          "end": 581.071
+          "start": 582.394,
+          "end": 582.963
         }
       ],
       "speaker": "Narrator",
@@ -7424,293 +7424,293 @@
     },
     {
       "text": "Une fois que je fus assis dans le fauteuil le plus grand mais le plus bas, fauteuil fait d’une seule matière un peu transparente, incolore et très confortable, le petit homme s’installa en face de moi, dans un siège semblable mais plus petit et plus haut afin que son visage soit au même niveau que le mien.",
-      "start": 582.314,
-      "end": 603.931,
+      "start": 583.811,
+      "end": 606.636,
       "words": [
         {
           "w": "Une",
-          "start": 582.314,
-          "end": 582.499
+          "start": 583.811,
+          "end": 583.985
         },
         {
           "w": "fois",
-          "start": 582.534,
-          "end": 582.708
+          "start": 584.008,
+          "end": 584.136
         },
         {
           "w": "que",
-          "start": 582.743,
-          "end": 582.813
+          "start": 584.171,
+          "end": 584.24
         },
         {
           "w": "je",
-          "start": 582.859,
-          "end": 582.941
+          "start": 584.287,
+          "end": 584.345
         },
         {
           "w": "fus",
-          "start": 583.01,
-          "end": 583.301
+          "start": 584.403,
+          "end": 584.554
         },
         {
           "w": "assis",
-          "start": 583.602,
-          "end": 584.032
+          "start": 584.612,
+          "end": 584.821
         },
         {
           "w": "dans",
-          "start": 584.055,
-          "end": 584.171
+          "start": 584.844,
+          "end": 584.96
         },
         {
           "w": "le",
-          "start": 584.195,
-          "end": 584.253
+          "start": 584.983,
+          "end": 585.03
         },
         {
           "w": "fauteuil",
-          "start": 584.311,
-          "end": 584.949
+          "start": 585.088,
+          "end": 585.68
         },
         {
           "w": "le",
-          "start": 585.448,
-          "end": 585.553
+          "start": 586.133,
+          "end": 586.26
         },
         {
           "w": "plus",
-          "start": 585.599,
-          "end": 585.773
+          "start": 586.307,
+          "end": 586.458
         },
         {
           "w": "grand",
-          "start": 585.785,
-          "end": 586.157
+          "start": 586.481,
+          "end": 586.829
         },
         {
           "w": "mais",
-          "start": 586.47,
-          "end": 586.598
+          "start": 587.456,
+          "end": 587.596
         },
         {
           "w": "le",
-          "start": 586.621,
-          "end": 586.679
+          "start": 587.619,
+          "end": 587.677
         },
         {
           "w": "plus",
-          "start": 586.725,
-          "end": 586.876
+          "start": 587.712,
+          "end": 587.863
         },
         {
           "w": "bas,",
-          "start": 586.9,
-          "end": 587.318
+          "start": 587.886,
+          "end": 588.315
         },
         {
           "w": "fauteuil",
-          "start": 587.979,
-          "end": 588.304
+          "start": 588.78,
+          "end": 589.384
         },
         {
           "w": "fait",
-          "start": 588.362,
-          "end": 588.49
-        },
-        {
-          "w": "d’une",
-          "start": 588.513,
-          "end": 588.688
-        },
-        {
-          "w": "seule",
-          "start": 588.711,
-          "end": 588.885
-        },
-        {
-          "w": "matière",
-          "start": 588.908,
-          "end": 589.454
-        },
-        {
-          "w": "un",
-          "start": 589.686,
-          "end": 589.837
-        },
-        {
-          "w": "peu",
-          "start": 589.883,
+          "start": 589.836,
           "end": 589.999
         },
         {
-          "w": "transparente,",
-          "start": 590.034,
-          "end": 590.975
+          "w": "d’une",
+          "start": 590.011,
+          "end": 590.196
         },
         {
-          "w": "incolore",
-          "start": 591.288,
-          "end": 592.031
+          "w": "seule",
+          "start": 590.208,
+          "end": 590.37
         },
         {
-          "w": "et",
-          "start": 592.403,
-          "end": 592.565
-        },
-        {
-          "w": "très",
-          "start": 592.67,
-          "end": 592.844
-        },
-        {
-          "w": "confortable,",
-          "start": 592.856,
-          "end": 593.715
-        },
-        {
-          "w": "le",
-          "start": 594.783,
-          "end": 594.887
-        },
-        {
-          "w": "petit",
-          "start": 594.934,
-          "end": 595.212
-        },
-        {
-          "w": "homme",
-          "start": 595.27,
-          "end": 595.41
-        },
-        {
-          "w": "s’installa",
-          "start": 595.433,
-          "end": 595.839
-        },
-        {
-          "w": "en",
-          "start": 595.862,
-          "end": 595.92
-        },
-        {
-          "w": "face",
-          "start": 595.99,
-          "end": 596.164
-        },
-        {
-          "w": "de",
-          "start": 596.199,
-          "end": 596.28
-        },
-        {
-          "w": "moi,",
-          "start": 596.326,
-          "end": 596.744
-        },
-        {
-          "w": "dans",
-          "start": 597.418,
-          "end": 597.58
+          "w": "matière",
+          "start": 590.405,
+          "end": 590.951
         },
         {
           "w": "un",
-          "start": 597.65,
-          "end": 597.696
+          "start": 591.299,
+          "end": 591.427
         },
         {
-          "w": "siège",
-          "start": 597.731,
-          "end": 598.033
+          "w": "peu",
+          "start": 591.485,
+          "end": 591.613
         },
         {
-          "w": "semblable",
-          "start": 598.068,
-          "end": 598.683
+          "w": "transparente,",
+          "start": 591.636,
+          "end": 592.507
         },
         {
-          "w": "mais",
-          "start": 599.055,
-          "end": 599.183
-        },
-        {
-          "w": "plus",
-          "start": 599.217,
-          "end": 599.333
-        },
-        {
-          "w": "petit",
-          "start": 599.357,
-          "end": 599.693
+          "w": "incolore",
+          "start": 593.041,
+          "end": 593.761
         },
         {
           "w": "et",
-          "start": 600.204,
-          "end": 600.332
+          "start": 594.155,
+          "end": 594.306
         },
         {
-          "w": "plus",
-          "start": 600.367,
-          "end": 600.541
+          "w": "très",
+          "start": 594.411,
+          "end": 594.562
         },
         {
-          "w": "haut",
-          "start": 600.564,
-          "end": 600.82
-        },
-        {
-          "w": "afin",
-          "start": 601.249,
-          "end": 601.504
-        },
-        {
-          "w": "que",
-          "start": 601.539,
-          "end": 601.597
-        },
-        {
-          "w": "son",
-          "start": 601.632,
-          "end": 601.725
-        },
-        {
-          "w": "visage",
-          "start": 601.76,
-          "end": 602.259
-        },
-        {
-          "w": "soit",
-          "start": 602.631,
-          "end": 602.805
-        },
-        {
-          "w": "au",
-          "start": 602.863,
-          "end": 602.898
-        },
-        {
-          "w": "même",
-          "start": 602.944,
-          "end": 603.13
-        },
-        {
-          "w": "niveau",
-          "start": 603.153,
-          "end": 603.397
-        },
-        {
-          "w": "que",
-          "start": 603.432,
-          "end": 603.501
+          "w": "confortable,",
+          "start": 594.596,
+          "end": 595.432
         },
         {
           "w": "le",
-          "start": 603.525,
-          "end": 603.583
+          "start": 596.292,
+          "end": 596.384
+        },
+        {
+          "w": "petit",
+          "start": 596.431,
+          "end": 596.698
+        },
+        {
+          "w": "homme",
+          "start": 596.756,
+          "end": 597.035
+        },
+        {
+          "w": "s’installa",
+          "start": 597.661,
+          "end": 598.102
+        },
+        {
+          "w": "en",
+          "start": 598.114,
+          "end": 598.16
+        },
+        {
+          "w": "face",
+          "start": 598.23,
+          "end": 598.404
+        },
+        {
+          "w": "de",
+          "start": 598.427,
+          "end": 598.509
+        },
+        {
+          "w": "moi,",
+          "start": 598.543,
+          "end": 598.903
+        },
+        {
+          "w": "dans",
+          "start": 599.437,
+          "end": 599.6
+        },
+        {
+          "w": "un",
+          "start": 599.646,
+          "end": 599.704
+        },
+        {
+          "w": "siège",
+          "start": 599.739,
+          "end": 600.064
+        },
+        {
+          "w": "semblable",
+          "start": 600.099,
+          "end": 600.703
+        },
+        {
+          "w": "mais",
+          "start": 601.086,
+          "end": 601.214
+        },
+        {
+          "w": "plus",
+          "start": 601.237,
+          "end": 601.365
+        },
+        {
+          "w": "petit",
+          "start": 601.388,
+          "end": 601.725
+        },
+        {
+          "w": "et",
+          "start": 602.235,
+          "end": 602.375
+        },
+        {
+          "w": "plus",
+          "start": 602.41,
+          "end": 602.607
+        },
+        {
+          "w": "haut",
+          "start": 602.642,
+          "end": 602.874
+        },
+        {
+          "w": "afin",
+          "start": 603.571,
+          "end": 603.849
+        },
+        {
+          "w": "que",
+          "start": 603.907,
+          "end": 603.977
+        },
+        {
+          "w": "son",
+          "start": 604.012,
+          "end": 604.105
+        },
+        {
+          "w": "visage",
+          "start": 604.139,
+          "end": 604.685
+        },
+        {
+          "w": "soit",
+          "start": 605.208,
+          "end": 605.405
+        },
+        {
+          "w": "au",
+          "start": 605.451,
+          "end": 605.498
+        },
+        {
+          "w": "même",
+          "start": 605.556,
+          "end": 605.776
+        },
+        {
+          "w": "niveau",
+          "start": 605.8,
+          "end": 606.09
+        },
+        {
+          "w": "que",
+          "start": 606.148,
+          "end": 606.218
+        },
+        {
+          "w": "le",
+          "start": 606.252,
+          "end": 606.31
         },
         {
           "w": "mien.",
-          "start": 603.618,
-          "end": 603.931
+          "start": 606.345,
+          "end": 606.636
         }
       ],
       "speaker": "Narrator",
@@ -7719,98 +7719,98 @@
     },
     {
       "text": "Il toucha alors une partie du mur et tout l’appareil devint transparent, sauf sa base et son sommet.",
-      "start": 605.022,
-      "end": 612.58,
+      "start": 607.75,
+      "end": 615.146,
       "words": [
         {
           "w": "Il",
-          "start": 605.022,
-          "end": 605.162
+          "start": 607.75,
+          "end": 607.878
         },
         {
           "w": "toucha",
-          "start": 605.208,
-          "end": 605.487
+          "start": 607.924,
+          "end": 608.215
         },
         {
           "w": "alors",
-          "start": 605.533,
-          "end": 605.754
+          "start": 608.261,
+          "end": 608.458
         },
         {
           "w": "une",
-          "start": 605.8,
-          "end": 605.87
+          "start": 608.505,
+          "end": 608.574
         },
         {
           "w": "partie",
-          "start": 605.905,
-          "end": 606.148
+          "start": 608.586,
+          "end": 608.795
         },
         {
           "w": "du",
-          "start": 606.16,
-          "end": 606.23
+          "start": 608.807,
+          "end": 608.876
         },
         {
           "w": "mur",
-          "start": 606.276,
-          "end": 606.52
+          "start": 608.923,
+          "end": 609.155
         },
         {
           "w": "et",
-          "start": 607.031,
-          "end": 607.159
+          "start": 609.677,
+          "end": 609.805
         },
         {
           "w": "tout",
-          "start": 607.263,
-          "end": 607.414
+          "start": 609.84,
+          "end": 609.933
         },
         {
           "w": "l’appareil",
-          "start": 607.449,
-          "end": 607.971
+          "start": 609.956,
+          "end": 610.513
         },
         {
           "w": "devint",
-          "start": 608.389,
-          "end": 608.691
+          "start": 611.036,
+          "end": 611.314
         },
         {
           "w": "transparent,",
-          "start": 608.703,
-          "end": 609.318
+          "start": 611.326,
+          "end": 611.895
         },
         {
           "w": "sauf",
-          "start": 609.991,
-          "end": 610.27
+          "start": 612.499,
+          "end": 612.777
         },
         {
           "w": "sa",
-          "start": 610.769,
-          "end": 610.932
+          "start": 613.369,
+          "end": 613.509
         },
         {
           "w": "base",
-          "start": 610.978,
-          "end": 611.408
+          "start": 613.555,
+          "end": 613.961
         },
         {
           "w": "et",
-          "start": 611.919,
-          "end": 612.035
+          "start": 614.472,
+          "end": 614.6
         },
         {
           "w": "son",
-          "start": 612.058,
-          "end": 612.162
+          "start": 614.635,
+          "end": 614.728
         },
         {
           "w": "sommet.",
-          "start": 612.186,
-          "end": 612.58
+          "start": 614.763,
+          "end": 615.146
         }
       ],
       "speaker": "Narrator",
@@ -7819,63 +7819,63 @@
     },
     {
       "text": "Nous étions comme en plein air mais dans une douce chaleur.",
-      "start": 613.672,
-      "end": 617.445,
+      "start": 616.098,
+      "end": 619.708,
       "words": [
         {
           "w": "Nous",
-          "start": 613.672,
-          "end": 613.811
+          "start": 616.098,
+          "end": 616.237
         },
         {
           "w": "étions",
-          "start": 613.869,
-          "end": 614.206
+          "start": 616.307,
+          "end": 616.667
         },
         {
           "w": "comme",
-          "start": 614.787,
-          "end": 614.984
+          "start": 617.189,
+          "end": 617.363
         },
         {
           "w": "en",
-          "start": 614.996,
-          "end": 615.042
+          "start": 617.386,
+          "end": 617.421
         },
         {
           "w": "plein",
-          "start": 615.135,
-          "end": 615.379
+          "start": 617.468,
+          "end": 617.653
         },
         {
           "w": "air",
-          "start": 615.472,
-          "end": 615.681
+          "start": 617.723,
+          "end": 617.932
         },
         {
           "w": "mais",
-          "start": 616.354,
-          "end": 616.482
+          "start": 618.524,
+          "end": 618.652
         },
         {
           "w": "dans",
-          "start": 616.505,
-          "end": 616.609
+          "start": 618.675,
+          "end": 618.791
         },
         {
           "w": "une",
-          "start": 616.667,
-          "end": 616.737
+          "start": 618.861,
+          "end": 618.954
         },
         {
           "w": "douce",
-          "start": 616.76,
-          "end": 616.923
+          "start": 618.977,
+          "end": 619.163
         },
         {
           "w": "chaleur.",
-          "start": 616.946,
-          "end": 617.445
+          "start": 619.186,
+          "end": 619.708
         }
       ],
       "speaker": "Narrator",
@@ -7884,73 +7884,73 @@
     },
     {
       "text": "Il me proposa d’enlever mon manteau, ce que je fis et il parla.",
-      "start": 617.956,
-      "end": 621.826,
+      "start": 620.312,
+      "end": 623.998,
       "words": [
         {
           "w": "Il",
-          "start": 617.956,
-          "end": 618.061
+          "start": 620.312,
+          "end": 620.428
         },
         {
           "w": "me",
-          "start": 618.096,
-          "end": 618.165
+          "start": 620.475,
+          "end": 620.556
         },
         {
           "w": "proposa",
-          "start": 618.212,
-          "end": 618.548
+          "start": 620.602,
+          "end": 621.009
         },
         {
           "w": "d’enlever",
-          "start": 618.595,
-          "end": 618.873
+          "start": 621.067,
+          "end": 621.357
         },
         {
           "w": "mon",
-          "start": 618.908,
-          "end": 619.001
+          "start": 621.392,
+          "end": 621.496
         },
         {
           "w": "manteau,",
-          "start": 619.036,
-          "end": 619.477
+          "start": 621.531,
+          "end": 621.949
         },
         {
           "w": "ce",
-          "start": 619.686,
-          "end": 619.779
+          "start": 621.972,
+          "end": 622.065
         },
         {
           "w": "que",
-          "start": 619.825,
-          "end": 619.907
+          "start": 622.123,
+          "end": 622.205
         },
         {
           "w": "je",
-          "start": 619.942,
-          "end": 620.011
+          "start": 622.239,
+          "end": 622.321
         },
         {
           "w": "fis",
-          "start": 620.081,
-          "end": 620.313
+          "start": 622.402,
+          "end": 622.657
         },
         {
           "w": "et",
-          "start": 620.917,
-          "end": 621.068
+          "start": 623.04,
+          "end": 623.191
         },
         {
           "w": "il",
-          "start": 621.091,
-          "end": 621.161
+          "start": 623.226,
+          "end": 623.296
         },
         {
           "w": "parla.",
-          "start": 621.219,
-          "end": 621.826
+          "start": 623.366,
+          "end": 623.998
         }
       ],
       "speaker": "Narrator",
@@ -7959,108 +7959,108 @@
     },
     {
       "text": "Vous regrettez beaucoup de n’avoir pas d’appareil photo afin de raconter notre entrevue à tous les hommes, preuve à l’appui?",
-      "start": 622.726,
-      "end": 629.018,
+      "start": 624.898,
+      "end": 631.19,
       "words": [
         {
           "w": "Vous",
-          "start": 622.726,
-          "end": 622.947
+          "start": 624.898,
+          "end": 625.119
         },
         {
           "w": "regrettez",
-          "start": 622.97,
-          "end": 623.388
+          "start": 625.142,
+          "end": 625.56
         },
         {
           "w": "beaucoup",
-          "start": 623.434,
-          "end": 623.783
+          "start": 625.606,
+          "end": 625.955
         },
         {
           "w": "de",
-          "start": 623.817,
-          "end": 623.875
+          "start": 625.989,
+          "end": 626.047
         },
         {
           "w": "n’avoir",
-          "start": 623.922,
-          "end": 624.154
+          "start": 626.094,
+          "end": 626.326
         },
         {
           "w": "pas",
-          "start": 624.212,
-          "end": 624.34
+          "start": 626.384,
+          "end": 626.512
         },
         {
           "w": "d’appareil",
-          "start": 624.363,
-          "end": 624.746
+          "start": 626.535,
+          "end": 626.918
         },
         {
           "w": "photo",
-          "start": 624.769,
-          "end": 625.211
+          "start": 626.941,
+          "end": 627.383
         },
         {
           "w": "afin",
-          "start": 625.454,
-          "end": 625.721
+          "start": 627.626,
+          "end": 627.893
         },
         {
           "w": "de",
-          "start": 625.756,
-          "end": 625.814
+          "start": 627.928,
+          "end": 627.986
         },
         {
           "w": "raconter",
-          "start": 625.872,
-          "end": 626.255
+          "start": 628.044,
+          "end": 628.427
         },
         {
           "w": "notre",
-          "start": 626.29,
-          "end": 626.522
+          "start": 628.462,
+          "end": 628.694
         },
         {
           "w": "entrevue",
-          "start": 626.546,
-          "end": 627.022
+          "start": 628.718,
+          "end": 629.194
         },
         {
           "w": "à",
-          "start": 627.057,
-          "end": 627.08
+          "start": 629.229,
+          "end": 629.252
         },
         {
           "w": "tous",
-          "start": 627.149,
-          "end": 627.277
+          "start": 629.321,
+          "end": 629.449
         },
         {
           "w": "les",
-          "start": 627.3,
-          "end": 627.428
+          "start": 629.472,
+          "end": 629.6
         },
         {
           "w": "hommes,",
-          "start": 627.498,
-          "end": 627.811
+          "start": 629.67,
+          "end": 629.983
         },
         {
           "w": "preuve",
-          "start": 627.985,
-          "end": 628.252
+          "start": 630.157,
+          "end": 630.424
         },
         {
           "w": "à",
-          "start": 628.276,
-          "end": 628.299
+          "start": 630.448,
+          "end": 630.471
         },
         {
           "w": "l’appui?",
-          "start": 628.334,
-          "end": 629.018
+          "start": 630.506,
+          "end": 631.19
         }
       ],
       "speaker": "Yahweh",
@@ -8069,18 +8069,18 @@
     },
     {
       "text": "Bien sûr…",
-      "start": 629.918,
-      "end": 630.846,
+      "start": 632.09,
+      "end": 633.019,
       "words": [
         {
           "w": "Bien",
-          "start": 629.918,
-          "end": 630.173
+          "start": 632.09,
+          "end": 632.345
         },
         {
           "w": "sûr…",
-          "start": 630.208,
-          "end": 630.846
+          "start": 632.38,
+          "end": 633.019
         }
       ],
       "speaker": "Raël",
@@ -8089,13 +8089,13 @@
     },
     {
       "text": "Écoutez-moi.",
-      "start": 631.746,
-      "end": 632.466,
+      "start": 633.919,
+      "end": 634.639,
       "words": [
         {
           "w": "Écoutez-moi.",
-          "start": 631.746,
-          "end": 632.466
+          "start": 633.919,
+          "end": 634.639
         }
       ],
       "speaker": "Yahweh",
@@ -8104,108 +8104,108 @@
     },
     {
       "text": "Vous allez leur raconter mais en leur disant la vérité sur ce qu’ils sont et sur ce que nous sommes.",
-      "start": 633.162,
-      "end": 638.015,
+      "start": 635.335,
+      "end": 640.188,
       "words": [
         {
           "w": "Vous",
-          "start": 633.162,
-          "end": 633.302
+          "start": 635.335,
+          "end": 635.475
         },
         {
           "w": "allez",
-          "start": 633.36,
-          "end": 633.511
+          "start": 635.533,
+          "end": 635.684
         },
         {
           "w": "leur",
-          "start": 633.546,
-          "end": 633.65
+          "start": 635.719,
+          "end": 635.823
         },
         {
           "w": "raconter",
-          "start": 633.696,
-          "end": 634.231
+          "start": 635.869,
+          "end": 636.404
         },
         {
           "w": "mais",
-          "start": 634.277,
-          "end": 634.393
+          "start": 636.45,
+          "end": 636.566
         },
         {
           "w": "en",
-          "start": 634.416,
-          "end": 634.474
+          "start": 636.589,
+          "end": 636.647
         },
         {
           "w": "leur",
-          "start": 634.521,
-          "end": 634.637
+          "start": 636.694,
+          "end": 636.81
         },
         {
           "w": "disant",
-          "start": 634.695,
-          "end": 635.02
+          "start": 636.868,
+          "end": 637.193
         },
         {
           "w": "la",
-          "start": 635.043,
-          "end": 635.101
+          "start": 637.216,
+          "end": 637.274
         },
         {
           "w": "vérité",
-          "start": 635.159,
-          "end": 635.577
+          "start": 637.332,
+          "end": 637.75
         },
         {
           "w": "sur",
-          "start": 635.624,
-          "end": 635.786
+          "start": 637.797,
+          "end": 637.959
         },
         {
           "w": "ce",
-          "start": 635.821,
-          "end": 635.868
+          "start": 637.994,
+          "end": 638.041
         },
         {
           "w": "qu’ils",
-          "start": 635.902,
-          "end": 636.135
+          "start": 638.075,
+          "end": 638.308
         },
         {
           "w": "sont",
-          "start": 636.158,
-          "end": 636.436
+          "start": 638.331,
+          "end": 638.609
         },
         {
           "w": "et",
-          "start": 636.762,
-          "end": 636.936
+          "start": 638.935,
+          "end": 639.109
         },
         {
           "w": "sur",
-          "start": 636.982,
-          "end": 637.145
+          "start": 639.155,
+          "end": 639.318
         },
         {
           "w": "ce",
-          "start": 637.179,
-          "end": 637.226
+          "start": 639.352,
+          "end": 639.399
         },
         {
           "w": "que",
-          "start": 637.249,
-          "end": 637.33
+          "start": 639.422,
+          "end": 639.503
         },
         {
           "w": "nous",
-          "start": 637.377,
-          "end": 637.516
+          "start": 639.55,
+          "end": 639.689
         },
         {
           "w": "sommes.",
-          "start": 637.551,
-          "end": 638.015
+          "start": 639.724,
+          "end": 640.188
         }
       ],
       "speaker": "Yahweh",
@@ -8214,83 +8214,83 @@
     },
     {
       "text": "Suivant leurs réactions, nous verrons si nous pouvons nous montrer à eux librement et officiellement.",
-      "start": 638.619,
-      "end": 644.412,
+      "start": 640.792,
+      "end": 646.585,
       "words": [
         {
           "w": "Suivant",
-          "start": 638.619,
-          "end": 638.991
+          "start": 640.792,
+          "end": 641.164
         },
         {
           "w": "leurs",
-          "start": 639.014,
-          "end": 639.153
+          "start": 641.187,
+          "end": 641.326
         },
         {
           "w": "réactions,",
-          "start": 639.176,
-          "end": 639.885
+          "start": 641.349,
+          "end": 642.058
         },
         {
           "w": "nous",
-          "start": 640.059,
-          "end": 640.21
+          "start": 642.232,
+          "end": 642.383
         },
         {
           "w": "verrons",
-          "start": 640.233,
-          "end": 640.535
+          "start": 642.406,
+          "end": 642.708
         },
         {
           "w": "si",
-          "start": 640.558,
-          "end": 640.651
+          "start": 642.731,
+          "end": 642.824
         },
         {
           "w": "nous",
-          "start": 640.709,
-          "end": 640.825
+          "start": 642.882,
+          "end": 642.998
         },
         {
           "w": "pouvons",
-          "start": 640.848,
-          "end": 641.138
+          "start": 643.021,
+          "end": 643.311
         },
         {
           "w": "nous",
-          "start": 641.173,
-          "end": 641.289
+          "start": 643.346,
+          "end": 643.462
         },
         {
           "w": "montrer",
-          "start": 641.313,
-          "end": 641.707
+          "start": 643.486,
+          "end": 643.88
         },
         {
           "w": "à",
-          "start": 641.754,
-          "end": 641.789
+          "start": 643.927,
+          "end": 643.962
         },
         {
           "w": "eux",
-          "start": 641.905,
-          "end": 642.09
+          "start": 644.078,
+          "end": 644.263
         },
         {
           "w": "librement",
-          "start": 642.369,
-          "end": 643.077
+          "start": 644.542,
+          "end": 645.25
         },
         {
           "w": "et",
-          "start": 643.193,
-          "end": 643.379
+          "start": 645.366,
+          "end": 645.552
         },
         {
           "w": "officiellement.",
-          "start": 643.495,
-          "end": 644.412
+          "start": 645.668,
+          "end": 646.585
         }
       ],
       "speaker": "Yahweh",
@@ -8299,148 +8299,148 @@
     },
     {
       "text": "Attendez de tout savoir avant de leur parler afin de vous défendre correctement contre ceux qui ne vous croiront pas et de pouvoir leur apporter des preuves incontestables.",
-      "start": 644.923,
-      "end": 654.606,
+      "start": 647.096,
+      "end": 656.779,
       "words": [
         {
           "w": "Attendez",
-          "start": 644.923,
-          "end": 645.364
+          "start": 647.096,
+          "end": 647.537
         },
         {
           "w": "de",
-          "start": 645.411,
-          "end": 645.492
+          "start": 647.584,
+          "end": 647.665
         },
         {
           "w": "tout",
-          "start": 645.562,
-          "end": 645.724
+          "start": 647.735,
+          "end": 647.897
         },
         {
           "w": "savoir",
-          "start": 645.747,
-          "end": 646.258
+          "start": 647.92,
+          "end": 648.431
         },
         {
           "w": "avant",
-          "start": 646.502,
-          "end": 646.781
+          "start": 648.675,
+          "end": 648.954
         },
         {
           "w": "de",
-          "start": 646.816,
-          "end": 646.874
+          "start": 648.989,
+          "end": 649.047
         },
         {
           "w": "leur",
-          "start": 646.932,
-          "end": 647.036
+          "start": 649.105,
+          "end": 649.209
         },
         {
           "w": "parler",
-          "start": 647.094,
-          "end": 647.501
+          "start": 649.267,
+          "end": 649.674
         },
         {
           "w": "afin",
-          "start": 647.744,
-          "end": 648.058
+          "start": 649.917,
+          "end": 650.231
         },
         {
           "w": "de",
-          "start": 648.104,
-          "end": 648.162
+          "start": 650.277,
+          "end": 650.335
         },
         {
           "w": "vous",
-          "start": 648.22,
-          "end": 648.348
+          "start": 650.393,
+          "end": 650.521
         },
         {
           "w": "défendre",
-          "start": 648.371,
-          "end": 648.847
+          "start": 650.544,
+          "end": 651.02
         },
         {
           "w": "correctement",
-          "start": 648.905,
-          "end": 649.544
+          "start": 651.078,
+          "end": 651.717
         },
         {
           "w": "contre",
-          "start": 649.59,
-          "end": 649.904
+          "start": 651.763,
+          "end": 652.077
         },
         {
           "w": "ceux",
-          "start": 649.973,
-          "end": 650.206
+          "start": 652.146,
+          "end": 652.379
         },
         {
           "w": "qui",
-          "start": 650.415,
-          "end": 650.542
+          "start": 652.588,
+          "end": 652.715
         },
         {
           "w": "ne",
-          "start": 650.6,
-          "end": 650.67
+          "start": 652.773,
+          "end": 652.843
         },
         {
           "w": "vous",
-          "start": 650.716,
-          "end": 650.844
+          "start": 652.889,
+          "end": 653.017
         },
         {
           "w": "croiront",
-          "start": 650.867,
-          "end": 651.204
+          "start": 653.04,
+          "end": 653.377
         },
         {
           "w": "pas",
-          "start": 651.251,
-          "end": 651.541
+          "start": 653.424,
+          "end": 653.714
         },
         {
           "w": "et",
-          "start": 651.819,
-          "end": 651.959
+          "start": 653.992,
+          "end": 654.132
         },
         {
           "w": "de",
-          "start": 652.005,
-          "end": 652.075
+          "start": 654.178,
+          "end": 654.248
         },
         {
           "w": "pouvoir",
-          "start": 652.121,
-          "end": 652.528
+          "start": 654.294,
+          "end": 654.701
         },
         {
           "w": "leur",
-          "start": 652.574,
-          "end": 652.69
+          "start": 654.747,
+          "end": 654.863
         },
         {
           "w": "apporter",
-          "start": 652.737,
-          "end": 653.108
+          "start": 654.91,
+          "end": 655.281
         },
         {
           "w": "des",
-          "start": 653.143,
-          "end": 653.236
+          "start": 655.316,
+          "end": 655.409
         },
         {
           "w": "preuves",
-          "start": 653.271,
-          "end": 653.596
+          "start": 655.444,
+          "end": 655.769
         },
         {
           "w": "incontestables.",
-          "start": 653.665,
-          "end": 654.606
+          "start": 655.838,
+          "end": 656.779
         }
       ],
       "speaker": "Yahweh",
@@ -8449,88 +8449,88 @@
     },
     {
       "text": "Vous écrirez tout ce que je vous dirai et ferez publier le livre regroupant ces écrits.",
-      "start": 655.047,
-      "end": 660.663,
+      "start": 657.22,
+      "end": 662.836,
       "words": [
         {
           "w": "Vous",
-          "start": 655.047,
-          "end": 655.221
+          "start": 657.22,
+          "end": 657.394
         },
         {
           "w": "écrirez",
-          "start": 655.291,
-          "end": 655.755
+          "start": 657.464,
+          "end": 657.928
         },
         {
           "w": "tout",
-          "start": 655.999,
-          "end": 656.254
+          "start": 658.172,
+          "end": 658.427
         },
         {
           "w": "ce",
-          "start": 656.278,
-          "end": 656.382
+          "start": 658.451,
+          "end": 658.555
         },
         {
           "w": "que",
-          "start": 656.44,
-          "end": 656.521
+          "start": 658.613,
+          "end": 658.694
         },
         {
           "w": "je",
-          "start": 656.568,
-          "end": 656.649
+          "start": 658.741,
+          "end": 658.822
         },
         {
           "w": "vous",
-          "start": 656.707,
-          "end": 656.835
+          "start": 658.88,
+          "end": 659.008
         },
         {
           "w": "dirai",
-          "start": 656.858,
-          "end": 657.241
+          "start": 659.031,
+          "end": 659.414
         },
         {
           "w": "et",
-          "start": 657.485,
-          "end": 657.636
+          "start": 659.658,
+          "end": 659.809
         },
         {
           "w": "ferez",
-          "start": 657.682,
-          "end": 657.949
+          "start": 659.855,
+          "end": 660.122
         },
         {
           "w": "publier",
-          "start": 657.984,
-          "end": 658.426
+          "start": 660.157,
+          "end": 660.599
         },
         {
           "w": "le",
-          "start": 658.472,
-          "end": 658.553
+          "start": 660.645,
+          "end": 660.726
         },
         {
           "w": "livre",
-          "start": 658.611,
-          "end": 659.041
+          "start": 660.784,
+          "end": 661.214
         },
         {
           "w": "regroupant",
-          "start": 659.215,
-          "end": 659.795
+          "start": 661.388,
+          "end": 661.968
         },
         {
           "w": "ces",
-          "start": 659.83,
-          "end": 659.981
+          "start": 662.003,
+          "end": 662.154
         },
         {
           "w": "écrits.",
-          "start": 660.063,
-          "end": 660.663
+          "start": 662.236,
+          "end": 662.836
         }
       ],
       "speaker": "Yahweh",
@@ -8539,28 +8539,28 @@
     },
     {
       "text": "Pourquoi m’avez-vous choisi moi?",
-      "start": 661.563,
-      "end": 663.328,
+      "start": 663.736,
+      "end": 665.501,
       "words": [
         {
           "w": "Pourquoi",
-          "start": 661.563,
-          "end": 661.981
+          "start": 663.736,
+          "end": 664.154
         },
         {
           "w": "m’avez-vous",
-          "start": 662.016,
-          "end": 662.387
+          "start": 664.189,
+          "end": 664.56
         },
         {
           "w": "choisi",
-          "start": 662.411,
-          "end": 662.724
+          "start": 664.584,
+          "end": 664.897
         },
         {
           "w": "moi?",
-          "start": 662.782,
-          "end": 663.328
+          "start": 664.955,
+          "end": 665.501
         }
       ],
       "speaker": "Raël",
@@ -8569,28 +8569,28 @@
     },
     {
       "text": "Pour beaucoup de raisons.",
-      "start": 664.228,
-      "end": 665.319,
+      "start": 666.401,
+      "end": 667.458,
       "words": [
         {
           "w": "Pour",
-          "start": 664.228,
-          "end": 664.425
+          "start": 666.401,
+          "end": 666.598
         },
         {
           "w": "beaucoup",
-          "start": 664.483,
-          "end": 664.75
+          "start": 666.645,
+          "end": 666.9
         },
         {
           "w": "de",
-          "start": 664.774,
-          "end": 664.82
+          "start": 666.923,
+          "end": 666.97
         },
         {
           "w": "raisons.",
-          "start": 664.855,
-          "end": 665.319
+          "start": 667.005,
+          "end": 667.458
         }
       ],
       "speaker": "Yahweh",
@@ -8599,133 +8599,133 @@
     },
     {
       "text": "D’abord, il nous fallait quelqu’un qui soit dans un pays où les idées nouvelles sont bien reçues et où il est possible de les exprimer.",
-      "start": 666.016,
-      "end": 673.586,
+      "start": 667.899,
+      "end": 675.306,
       "words": [
         {
           "w": "D’abord,",
-          "start": 666.016,
-          "end": 666.643
+          "start": 667.899,
+          "end": 668.549
         },
         {
           "w": "il",
-          "start": 666.852,
-          "end": 666.956
+          "start": 668.723,
+          "end": 668.804
         },
         {
           "w": "nous",
-          "start": 667.003,
-          "end": 667.119
+          "start": 668.851,
+          "end": 668.967
         },
         {
           "w": "fallait",
-          "start": 667.142,
-          "end": 667.374
+          "start": 668.99,
+          "end": 669.211
         },
         {
           "w": "quelqu’un",
-          "start": 667.409,
-          "end": 667.815
+          "start": 669.234,
+          "end": 669.582
         },
         {
           "w": "qui",
-          "start": 667.874,
-          "end": 667.99
+          "start": 669.64,
+          "end": 669.745
         },
         {
           "w": "soit",
-          "start": 668.048,
-          "end": 668.257
+          "start": 669.791,
+          "end": 669.965
         },
         {
           "w": "dans",
-          "start": 668.28,
-          "end": 668.419
+          "start": 669.988,
+          "end": 670.128
         },
         {
           "w": "un",
-          "start": 668.489,
-          "end": 668.535
+          "start": 670.197,
+          "end": 670.244
         },
         {
           "w": "pays",
-          "start": 668.593,
-          "end": 669.058
+          "start": 670.302,
+          "end": 670.766
         },
         {
           "w": "où",
-          "start": 669.174,
-          "end": 669.383
+          "start": 670.882,
+          "end": 671.091
         },
         {
           "w": "les",
-          "start": 669.441,
-          "end": 669.557
+          "start": 671.149,
+          "end": 671.266
         },
         {
           "w": "idées",
-          "start": 669.627,
-          "end": 669.836
+          "start": 671.347,
+          "end": 671.567
         },
         {
           "w": "nouvelles",
-          "start": 669.87,
-          "end": 670.265
+          "start": 671.602,
+          "end": 671.985
         },
         {
           "w": "sont",
-          "start": 670.288,
-          "end": 670.451
+          "start": 672.009,
+          "end": 672.171
         },
         {
           "w": "bien",
-          "start": 670.486,
-          "end": 670.672
+          "start": 672.206,
+          "end": 672.415
         },
         {
           "w": "reçues",
-          "start": 670.718,
-          "end": 671.217
+          "start": 672.473,
+          "end": 672.949
         },
         {
           "w": "et",
-          "start": 671.461,
-          "end": 671.624
+          "start": 673.158,
+          "end": 673.332
         },
         {
           "w": "où",
-          "start": 671.658,
-          "end": 671.74
+          "start": 673.379,
+          "end": 673.437
         },
         {
           "w": "il",
-          "start": 671.786,
-          "end": 671.844
+          "start": 673.483,
+          "end": 673.541
         },
         {
           "w": "est",
-          "start": 671.914,
-          "end": 671.983
+          "start": 673.611,
+          "end": 673.68
         },
         {
           "w": "possible",
-          "start": 672.03,
-          "end": 672.599
+          "start": 673.727,
+          "end": 674.319
         },
         {
           "w": "de",
-          "start": 672.645,
-          "end": 672.715
+          "start": 674.365,
+          "end": 674.435
         },
         {
           "w": "les",
-          "start": 672.75,
-          "end": 672.866
+          "start": 674.482,
+          "end": 674.598
         },
         {
           "w": "exprimer.",
-          "start": 672.924,
-          "end": 673.586
+          "start": 674.656,
+          "end": 675.306
         }
       ],
       "speaker": "Yahweh",
@@ -8734,128 +8734,128 @@
     },
     {
       "text": "La France est le pays où la démocratie est née et son image sur la Terre entière est celle du pays de la liberté.",
-      "start": 674.398,
-      "end": 682.188,
+      "start": 675.817,
+      "end": 683.096,
       "words": [
         {
           "w": "La",
-          "start": 674.398,
-          "end": 674.526
+          "start": 675.817,
+          "end": 675.944
         },
         {
           "w": "France",
-          "start": 674.584,
-          "end": 675.107
+          "start": 676.014,
+          "end": 676.571
         },
         {
           "w": "est",
-          "start": 675.223,
-          "end": 675.385
+          "start": 676.687,
+          "end": 676.827
         },
         {
           "w": "le",
-          "start": 675.42,
-          "end": 675.49
+          "start": 676.862,
+          "end": 676.931
         },
         {
           "w": "pays",
-          "start": 675.548,
-          "end": 675.977
+          "start": 676.989,
+          "end": 677.338
         },
         {
           "w": "où",
-          "start": 676.07,
-          "end": 676.233
+          "start": 677.407,
+          "end": 677.535
         },
         {
           "w": "la",
-          "start": 676.279,
-          "end": 676.349
+          "start": 677.593,
+          "end": 677.663
         },
         {
           "w": "démocratie",
-          "start": 676.395,
-          "end": 677.092
+          "start": 677.721,
+          "end": 678.382
         },
         {
           "w": "est",
-          "start": 677.173,
-          "end": 677.289
+          "start": 678.406,
+          "end": 678.475
         },
         {
           "w": "née",
-          "start": 677.359,
-          "end": 677.661
+          "start": 678.533,
+          "end": 678.812
         },
         {
           "w": "et",
-          "start": 677.835,
-          "end": 678.009
+          "start": 678.986,
+          "end": 679.16
         },
         {
           "w": "son",
-          "start": 678.044,
-          "end": 678.195
+          "start": 679.195,
+          "end": 679.358
         },
         {
           "w": "image",
-          "start": 678.264,
-          "end": 678.682
+          "start": 679.439,
+          "end": 679.811
         },
         {
           "w": "sur",
-          "start": 678.74,
-          "end": 678.926
+          "start": 679.845,
+          "end": 679.996
         },
         {
           "w": "la",
-          "start": 678.961,
-          "end": 679.03
+          "start": 680.031,
+          "end": 680.101
         },
         {
           "w": "Terre",
-          "start": 679.088,
-          "end": 679.297
+          "start": 680.171,
+          "end": 680.368
         },
         {
           "w": "entière",
-          "start": 679.321,
-          "end": 680.029
+          "start": 680.391,
+          "end": 680.995
         },
         {
           "w": "est",
-          "start": 680.238,
-          "end": 680.435
+          "start": 681.169,
+          "end": 681.366
         },
         {
           "w": "celle",
-          "start": 680.47,
-          "end": 680.737
+          "start": 681.401,
+          "end": 681.668
         },
         {
           "w": "du",
-          "start": 680.76,
-          "end": 680.865
+          "start": 681.692,
+          "end": 681.808
         },
         {
           "w": "pays",
-          "start": 680.923,
-          "end": 681.213
+          "start": 681.866,
+          "end": 682.179
         },
         {
           "w": "de",
-          "start": 681.248,
-          "end": 681.318
+          "start": 682.214,
+          "end": 682.284
         },
         {
           "w": "la",
-          "start": 681.364,
-          "end": 681.434
+          "start": 682.33,
+          "end": 682.4
         },
         {
           "w": "liberté.",
-          "start": 681.492,
-          "end": 682.188
+          "start": 682.446,
+          "end": 683.096
         }
       ],
       "speaker": "Yahweh",
@@ -8864,63 +8864,63 @@
     },
     {
       "text": "Ensuite, il fallait quelqu’un qui soit intelligent et ouvert à tout.",
-      "start": 682.792,
-      "end": 687.088,
+      "start": 683.48,
+      "end": 687.52,
       "words": [
         {
           "w": "Ensuite,",
-          "start": 682.792,
-          "end": 683.431
+          "start": 683.48,
+          "end": 684.083
         },
         {
           "w": "il",
-          "start": 683.64,
-          "end": 683.791
+          "start": 684.292,
+          "end": 684.408
         },
         {
           "w": "fallait",
-          "start": 683.86,
-          "end": 684.081
+          "start": 684.466,
+          "end": 684.675
         },
         {
           "w": "quelqu’un",
-          "start": 684.116,
-          "end": 684.522
+          "start": 684.699,
+          "end": 685.047
         },
         {
           "w": "qui",
-          "start": 684.58,
-          "end": 684.684
+          "start": 685.105,
+          "end": 685.209
         },
         {
           "w": "soit",
-          "start": 684.743,
-          "end": 684.963
+          "start": 685.256,
+          "end": 685.488
         },
         {
           "w": "intelligent",
-          "start": 685.021,
-          "end": 685.66
+          "start": 685.546,
+          "end": 686.208
         },
         {
           "w": "et",
-          "start": 685.869,
-          "end": 686.043
+          "start": 686.382,
+          "end": 686.556
         },
         {
           "w": "ouvert",
-          "start": 686.101,
-          "end": 686.53
+          "start": 686.626,
+          "end": 687.055
         },
         {
           "w": "à",
-          "start": 686.589,
-          "end": 686.658
+          "start": 687.079,
+          "end": 687.102
         },
         {
           "w": "tout.",
-          "start": 686.774,
-          "end": 687.088
+          "start": 687.183,
+          "end": 687.52
         }
       ],
       "speaker": "Yahweh",
@@ -8928,74 +8928,74 @@
       "paragraph": 46
     },
     {
-      "text": "Enfin et surtout, il nous fallait quelqu’un qui soit libre-penseur sans être antireligieux.",
-      "start": 687.9,
-      "end": 693.798,
+      "text": "Enfin et surtout, il nous fallait quelqu’un qui soit libre-penseur sans être anti-religieux.",
+      "start": 687.729,
+      "end": 693.58,
       "words": [
         {
           "w": "Enfin",
-          "start": 687.9,
-          "end": 688.353
+          "start": 687.729,
+          "end": 688.216
         },
         {
           "w": "et",
-          "start": 688.446,
-          "end": 688.609
+          "start": 688.46,
+          "end": 688.634
         },
         {
           "w": "surtout,",
-          "start": 688.643,
-          "end": 689.143
+          "start": 688.681,
+          "end": 689.226
         },
         {
           "w": "il",
-          "start": 689.468,
-          "end": 689.572
+          "start": 689.435,
+          "end": 689.528
         },
         {
           "w": "nous",
-          "start": 689.619,
-          "end": 689.735
+          "start": 689.575,
+          "end": 689.691
         },
         {
           "w": "fallait",
-          "start": 689.758,
-          "end": 689.99
+          "start": 689.714,
+          "end": 689.946
         },
         {
           "w": "quelqu’un",
-          "start": 690.025,
-          "end": 690.397
+          "start": 689.969,
+          "end": 690.306
         },
         {
           "w": "qui",
-          "start": 690.455,
-          "end": 690.559
+          "start": 690.364,
+          "end": 690.457
         },
         {
           "w": "soit",
-          "start": 690.617,
-          "end": 690.803
+          "start": 690.515,
+          "end": 690.713
         },
         {
           "w": "libre-penseur",
-          "start": 690.838,
-          "end": 691.767
+          "start": 690.759,
+          "end": 691.676
         },
         {
           "w": "sans",
-          "start": 692.092,
-          "end": 692.405
+          "start": 691.955,
+          "end": 692.257
         },
         {
           "w": "être",
-          "start": 692.521,
-          "end": 692.73
+          "start": 692.35,
+          "end": 692.558
         },
         {
-          "w": "antireligieux.",
-          "start": 692.777,
-          "end": 693.798
+          "w": "anti-religieux.",
+          "start": 692.582,
+          "end": 693.58
         }
       ],
       "speaker": "Yahweh",
@@ -9004,143 +9004,143 @@
     },
     {
       "text": "Étant de père juif et de mère catholique, il se trouve que vous étiez le trait d’union idéal entre deux peuples très importants dans l’histoire du monde.",
-      "start": 694.611,
-      "end": 702.936,
+      "start": 693.963,
+      "end": 702.265,
       "words": [
         {
           "w": "Étant",
-          "start": 694.611,
-          "end": 694.913
+          "start": 693.963,
+          "end": 694.288
         },
         {
           "w": "de",
-          "start": 694.948,
-          "end": 695.017
+          "start": 694.312,
+          "end": 694.381
         },
         {
           "w": "père",
-          "start": 695.075,
-          "end": 695.273
+          "start": 694.428,
+          "end": 694.625
         },
         {
           "w": "juif",
-          "start": 695.308,
-          "end": 695.61
+          "start": 694.66,
+          "end": 694.962
         },
         {
           "w": "et",
-          "start": 695.656,
-          "end": 695.703
+          "start": 695.02,
+          "end": 695.066
         },
         {
           "w": "de",
-          "start": 695.737,
-          "end": 695.807
+          "start": 695.101,
+          "end": 695.171
         },
         {
           "w": "mère",
-          "start": 695.865,
-          "end": 696.074
+          "start": 695.229,
+          "end": 695.426
         },
         {
           "w": "catholique,",
-          "start": 696.097,
-          "end": 696.747
+          "start": 695.45,
+          "end": 696.077
         },
         {
           "w": "il",
-          "start": 696.956,
-          "end": 697.084
+          "start": 696.286,
+          "end": 696.413
         },
         {
           "w": "se",
-          "start": 697.131,
-          "end": 697.235
+          "start": 696.495,
+          "end": 696.587
         },
         {
           "w": "trouve",
-          "start": 697.281,
-          "end": 697.583
+          "start": 696.634,
+          "end": 696.924
         },
         {
           "w": "que",
-          "start": 697.607,
-          "end": 697.688
+          "start": 696.947,
+          "end": 697.029
         },
         {
           "w": "vous",
-          "start": 697.734,
-          "end": 697.862
+          "start": 697.075,
+          "end": 697.203
         },
         {
           "w": "étiez",
-          "start": 697.943,
-          "end": 698.164
+          "start": 697.284,
+          "end": 697.493
         },
         {
           "w": "le",
-          "start": 698.21,
-          "end": 698.303
+          "start": 697.528,
+          "end": 697.621
         },
         {
           "w": "trait",
-          "start": 698.361,
-          "end": 698.582
+          "start": 697.667,
+          "end": 697.876
         },
         {
           "w": "d’union",
-          "start": 698.617,
-          "end": 698.953
+          "start": 697.911,
+          "end": 698.248
         },
         {
           "w": "idéal",
-          "start": 699.035,
-          "end": 699.603
+          "start": 698.317,
+          "end": 698.886
         },
         {
           "w": "entre",
-          "start": 699.778,
-          "end": 700.207
+          "start": 699.095,
+          "end": 699.478
         },
         {
           "w": "deux",
-          "start": 700.288,
-          "end": 700.428
+          "start": 699.594,
+          "end": 699.745
         },
         {
           "w": "peuples",
-          "start": 700.474,
-          "end": 700.857
+          "start": 699.792,
+          "end": 700.175
         },
         {
           "w": "très",
-          "start": 700.892,
-          "end": 701.171
+          "start": 700.21,
+          "end": 700.488
         },
         {
           "w": "importants",
-          "start": 701.24,
-          "end": 701.74
+          "start": 700.558,
+          "end": 701.057
         },
         {
           "w": "dans",
-          "start": 701.763,
-          "end": 701.891
+          "start": 701.08,
+          "end": 701.197
         },
         {
           "w": "l’histoire",
-          "start": 701.914,
-          "end": 702.343
+          "start": 701.22,
+          "end": 701.638
         },
         {
           "w": "du",
-          "start": 702.367,
-          "end": 702.448
+          "start": 701.661,
+          "end": 701.742
         },
         {
           "w": "monde.",
-          "start": 702.494,
-          "end": 702.936
+          "start": 701.789,
+          "end": 702.265
         }
       ],
       "speaker": "Yahweh",
@@ -9149,113 +9149,113 @@
     },
     {
       "text": "D’autre part, votre activité ne vous prédisposant en rien à des révélations incroyables pour la plupart rendront vos dires plus crédibles.",
-      "start": 703.377,
-      "end": 711.84,
+      "start": 702.706,
+      "end": 711.03,
       "words": [
         {
           "w": "D’autre",
-          "start": 703.377,
-          "end": 703.667
+          "start": 702.706,
+          "end": 703.008
         },
         {
           "w": "part,",
-          "start": 703.713,
-          "end": 704.201
+          "start": 703.066,
+          "end": 703.53
         },
         {
           "w": "votre",
-          "start": 704.41,
-          "end": 704.665
+          "start": 703.739,
+          "end": 703.983
         },
         {
           "w": "activité",
-          "start": 704.689,
-          "end": 705.199
+          "start": 704.006,
+          "end": 704.517
         },
         {
           "w": "ne",
-          "start": 705.258,
-          "end": 705.339
+          "start": 704.575,
+          "end": 704.656
         },
         {
           "w": "vous",
-          "start": 705.385,
-          "end": 705.513
+          "start": 704.703,
+          "end": 704.83
         },
         {
           "w": "prédisposant",
-          "start": 705.536,
-          "end": 706.291
+          "start": 704.854,
+          "end": 705.55
         },
         {
           "w": "en",
-          "start": 706.314,
-          "end": 706.36
+          "start": 705.585,
+          "end": 705.643
         },
         {
           "w": "rien",
-          "start": 706.43,
-          "end": 706.778
+          "start": 705.736,
+          "end": 706.073
         },
         {
           "w": "à",
-          "start": 707.022,
-          "end": 707.104
+          "start": 706.317,
+          "end": 706.398
         },
         {
           "w": "des",
-          "start": 707.185,
-          "end": 707.278
+          "start": 706.479,
+          "end": 706.584
         },
         {
           "w": "révélations",
-          "start": 707.313,
-          "end": 707.916
+          "start": 706.618,
+          "end": 707.234
         },
         {
           "w": "incroyables",
-          "start": 707.939,
-          "end": 708.741
+          "start": 707.269,
+          "end": 708.07
         },
         {
           "w": "pour",
-          "start": 708.764,
-          "end": 708.903
+          "start": 708.093,
+          "end": 708.232
         },
         {
           "w": "la",
-          "start": 708.938,
-          "end": 708.996
+          "start": 708.267,
+          "end": 708.325
         },
         {
           "w": "plupart",
-          "start": 709.054,
-          "end": 709.681
+          "start": 708.383,
+          "end": 708.975
         },
         {
           "w": "rendront",
-          "start": 710.006,
-          "end": 710.447
+          "start": 709.3,
+          "end": 709.707
         },
         {
           "w": "vos",
-          "start": 710.494,
-          "end": 710.633
+          "start": 709.753,
+          "end": 709.881
         },
         {
           "w": "dires",
-          "start": 710.656,
-          "end": 710.923
+          "start": 709.904,
+          "end": 710.159
         },
         {
           "w": "plus",
-          "start": 710.946,
-          "end": 711.109
+          "start": 710.183,
+          "end": 710.345
         },
         {
           "w": "crédibles.",
-          "start": 711.132,
-          "end": 711.84
+          "start": 710.368,
+          "end": 711.03
         }
       ],
       "speaker": "Yahweh",
@@ -9264,73 +9264,73 @@
     },
     {
       "text": "N’étant pas un scientifique, vous ne compliquerez pas la chose et l’expliquerez simplement.",
-      "start": 712.792,
-      "end": 717.262,
+      "start": 712.145,
+      "end": 716.823,
       "words": [
         {
           "w": "N’étant",
-          "start": 712.792,
-          "end": 713.094
+          "start": 712.145,
+          "end": 712.446
         },
         {
           "w": "pas",
-          "start": 713.129,
-          "end": 713.268
+          "start": 712.481,
+          "end": 712.644
         },
         {
           "w": "un",
-          "start": 713.292,
-          "end": 713.35
+          "start": 712.702,
+          "end": 712.748
         },
         {
           "w": "scientifique,",
-          "start": 713.396,
-          "end": 714.232
+          "start": 712.795,
+          "end": 713.642
         },
         {
           "w": "vous",
-          "start": 714.441,
-          "end": 714.58
+          "start": 713.816,
+          "end": 713.979
         },
         {
           "w": "ne",
-          "start": 714.603,
-          "end": 714.673
+          "start": 714.014,
+          "end": 714.095
         },
         {
           "w": "compliquerez",
-          "start": 714.731,
-          "end": 715.219
+          "start": 714.165,
+          "end": 714.652
         },
         {
           "w": "pas",
-          "start": 715.254,
-          "end": 715.381
+          "start": 714.687,
+          "end": 714.815
         },
         {
           "w": "la",
-          "start": 715.405,
-          "end": 715.486
+          "start": 714.838,
+          "end": 714.919
         },
         {
           "w": "chose",
-          "start": 715.544,
-          "end": 715.881
+          "start": 714.977,
+          "end": 715.361
         },
         {
           "w": "et",
-          "start": 715.939,
-          "end": 716.043
+          "start": 715.419,
+          "end": 715.546
         },
         {
           "w": "l’expliquerez",
-          "start": 716.078,
-          "end": 716.6
+          "start": 715.581,
+          "end": 716.115
         },
         {
           "w": "simplement.",
-          "start": 716.647,
-          "end": 717.262
+          "start": 716.173,
+          "end": 716.823
         }
       ],
       "speaker": "Yahweh",
@@ -9338,104 +9338,104 @@
       "paragraph": 46
     },
     {
-      "text": "N’étant pas un littéraire, vous ne ferez pas de phrases compliquées et difficiles à lire du plus grande nombre.",
-      "start": 717.866,
-      "end": 724.189,
+      "text": "N’étant pas un littéraire, vous ne ferez pas de phrases compliquées et difficiles à lire du plus grand nombre.",
+      "start": 717.334,
+      "end": 723.417,
       "words": [
         {
           "w": "N’étant",
-          "start": 717.866,
-          "end": 718.168
+          "start": 717.334,
+          "end": 717.625
         },
         {
           "w": "pas",
-          "start": 718.203,
-          "end": 718.365
+          "start": 717.659,
+          "end": 717.822
         },
         {
           "w": "un",
-          "start": 718.423,
-          "end": 718.47
+          "start": 717.88,
+          "end": 717.926
         },
         {
           "w": "littéraire,",
-          "start": 718.504,
-          "end": 719.282
+          "start": 717.961,
+          "end": 718.739
         },
         {
           "w": "vous",
-          "start": 719.456,
-          "end": 719.596
+          "start": 718.913,
+          "end": 719.064
         },
         {
           "w": "ne",
-          "start": 719.619,
-          "end": 719.689
+          "start": 719.087,
+          "end": 719.169
         },
         {
           "w": "ferez",
-          "start": 719.735,
-          "end": 719.967
+          "start": 719.227,
+          "end": 719.389
         },
         {
           "w": "pas",
-          "start": 720.002,
-          "end": 720.13
+          "start": 719.424,
+          "end": 719.552
         },
         {
           "w": "de",
-          "start": 720.153,
-          "end": 720.234
+          "start": 719.575,
+          "end": 719.656
         },
         {
           "w": "phrases",
-          "start": 720.269,
-          "end": 720.629
+          "start": 719.691,
+          "end": 720.005
         },
         {
           "w": "compliquées",
-          "start": 720.652,
-          "end": 721.302
+          "start": 720.028,
+          "end": 720.597
         },
         {
           "w": "et",
-          "start": 721.419,
-          "end": 721.593
+          "start": 720.771,
+          "end": 720.945
         },
         {
           "w": "difficiles",
-          "start": 721.651,
-          "end": 722.266
+          "start": 721.015,
+          "end": 721.665
         },
         {
           "w": "à",
-          "start": 722.359,
-          "end": 722.382
+          "start": 721.746,
+          "end": 721.804
         },
         {
           "w": "lire",
-          "start": 722.429,
-          "end": 722.765
+          "start": 721.897,
+          "end": 722.176
         },
         {
           "w": "du",
-          "start": 722.8,
-          "end": 722.928
+          "start": 722.21,
+          "end": 722.292
         },
         {
           "w": "plus",
-          "start": 722.997,
-          "end": 723.172
+          "start": 722.338,
+          "end": 722.501
         },
         {
-          "w": "grande",
-          "start": 723.195,
-          "end": 723.462
+          "w": "grand",
+          "start": 722.524,
+          "end": 722.698
         },
         {
           "w": "nombre.",
-          "start": 723.497,
-          "end": 724.189
+          "start": 722.745,
+          "end": 723.417
         }
       ],
       "speaker": "Yahweh",
@@ -9444,123 +9444,123 @@
     },
     {
       "text": "Enfin, nous avons décidé de choisir quelqu’un après la première explosion atomique qui eut lieu en 1945 et vous êtes né en 1946.",
-      "start": 724.789,
-      "end": 734.181,
+      "start": 724.017,
+      "end": 733.409,
       "words": [
         {
           "w": "Enfin,",
-          "start": 724.789,
-          "end": 725.288
+          "start": 724.017,
+          "end": 724.516
         },
         {
           "w": "nous",
-          "start": 725.497,
-          "end": 725.637
+          "start": 724.725,
+          "end": 724.865
         },
         {
           "w": "avons",
-          "start": 725.695,
-          "end": 725.869
+          "start": 724.923,
+          "end": 725.097
         },
         {
           "w": "décidé",
-          "start": 725.892,
-          "end": 726.263
+          "start": 725.12,
+          "end": 725.491
         },
         {
           "w": "de",
-          "start": 726.31,
-          "end": 726.38
+          "start": 725.538,
+          "end": 725.608
         },
         {
           "w": "choisir",
-          "start": 726.414,
-          "end": 726.763
+          "start": 725.642,
+          "end": 725.991
         },
         {
           "w": "quelqu’un",
-          "start": 726.821,
-          "end": 727.215
+          "start": 726.049,
+          "end": 726.443
         },
         {
           "w": "après",
-          "start": 727.297,
-          "end": 727.645
+          "start": 726.525,
+          "end": 726.873
         },
         {
           "w": "la",
-          "start": 727.668,
-          "end": 727.726
+          "start": 726.896,
+          "end": 726.954
         },
         {
           "w": "première",
-          "start": 727.784,
-          "end": 728.133
+          "start": 727.012,
+          "end": 727.361
         },
         {
           "w": "explosion",
-          "start": 728.156,
-          "end": 728.609
+          "start": 727.384,
+          "end": 727.837
         },
         {
           "w": "atomique",
-          "start": 728.655,
-          "end": 729.201
+          "start": 727.883,
+          "end": 728.429
         },
         {
           "w": "qui",
-          "start": 729.445,
-          "end": 729.596
+          "start": 728.673,
+          "end": 728.824
         },
         {
           "w": "eut",
-          "start": 729.619,
-          "end": 729.712
+          "start": 728.847,
+          "end": 728.94
         },
         {
           "w": "lieu",
-          "start": 729.735,
-          "end": 729.979
+          "start": 728.963,
+          "end": 729.207
         },
         {
           "w": "en",
-          "start": 730.06,
-          "end": 730.211
+          "start": 729.288,
+          "end": 729.439
         },
         {
           "w": "1945",
-          "start": 730.292,
-          "end": 731.407
+          "start": 729.52,
+          "end": 730.635
         },
         {
           "w": "et",
-          "start": 731.79,
-          "end": 731.929
+          "start": 731.018,
+          "end": 731.157
         },
         {
           "w": "vous",
-          "start": 731.964,
-          "end": 732.08
+          "start": 731.192,
+          "end": 731.308
         },
         {
           "w": "êtes",
-          "start": 732.161,
-          "end": 732.312
+          "start": 731.389,
+          "end": 731.54
         },
         {
           "w": "né",
-          "start": 732.335,
-          "end": 732.51
+          "start": 731.563,
+          "end": 731.738
         },
         {
           "w": "en",
-          "start": 732.591,
-          "end": 732.742
+          "start": 731.819,
+          "end": 731.97
         },
         {
           "w": "1946.",
-          "start": 732.811,
-          "end": 734.181
+          "start": 732.039,
+          "end": 733.409
         }
       ],
       "speaker": "Yahweh",
@@ -9569,53 +9569,53 @@
     },
     {
       "text": "Nous vous suivons depuis votre naissance et même avant.",
-      "start": 734.692,
-      "end": 737.885,
+      "start": 733.92,
+      "end": 737.113,
       "words": [
         {
           "w": "Nous",
-          "start": 734.692,
-          "end": 734.843
+          "start": 733.92,
+          "end": 734.071
         },
         {
           "w": "vous",
-          "start": 734.866,
-          "end": 734.994
+          "start": 734.094,
+          "end": 734.222
         },
         {
           "w": "suivons",
-          "start": 735.017,
-          "end": 735.424
+          "start": 734.245,
+          "end": 734.652
         },
         {
           "w": "depuis",
-          "start": 735.459,
-          "end": 735.726
+          "start": 734.687,
+          "end": 734.954
         },
         {
           "w": "votre",
-          "start": 735.749,
-          "end": 735.993
+          "start": 734.977,
+          "end": 735.221
         },
         {
           "w": "naissance",
-          "start": 736.039,
-          "end": 736.666
+          "start": 735.267,
+          "end": 735.894
         },
         {
           "w": "et",
-          "start": 736.84,
-          "end": 737.014
+          "start": 736.068,
+          "end": 736.242
         },
         {
           "w": "même",
-          "start": 737.072,
-          "end": 737.351
+          "start": 736.3,
+          "end": 736.579
         },
         {
           "w": "avant.",
-          "start": 737.421,
-          "end": 737.885
+          "start": 736.649,
+          "end": 737.113
         }
       ],
       "speaker": "Yahweh",
@@ -9624,38 +9624,38 @@
     },
     {
       "text": "Voilà pourquoi nous vous avons choisi.",
-      "start": 738.326,
-      "end": 740.056,
+      "start": 737.554,
+      "end": 739.284,
       "words": [
         {
           "w": "Voilà",
-          "start": 738.326,
-          "end": 738.57
+          "start": 737.554,
+          "end": 737.798
         },
         {
           "w": "pourquoi",
-          "start": 738.616,
-          "end": 738.918
+          "start": 737.844,
+          "end": 738.146
         },
         {
           "w": "nous",
-          "start": 738.953,
-          "end": 739.069
+          "start": 738.181,
+          "end": 738.297
         },
         {
           "w": "vous",
-          "start": 739.092,
-          "end": 739.209
+          "start": 738.32,
+          "end": 738.437
         },
         {
           "w": "avons",
-          "start": 739.278,
-          "end": 739.476
+          "start": 738.506,
+          "end": 738.704
         },
         {
           "w": "choisi.",
-          "start": 739.499,
-          "end": 740.056
+          "start": 738.727,
+          "end": 739.284
         }
       ],
       "speaker": "Yahweh",
@@ -9664,38 +9664,38 @@
     },
     {
       "text": "Avez-vous d’autres questions à me poser?",
-      "start": 740.66,
-      "end": 742.615,
+      "start": 739.888,
+      "end": 741.843,
       "words": [
         {
           "w": "Avez-vous",
-          "start": 740.66,
-          "end": 741.031
+          "start": 739.888,
+          "end": 740.259
         },
         {
           "w": "d’autres",
-          "start": 741.055,
-          "end": 741.322
+          "start": 740.283,
+          "end": 740.55
         },
         {
           "w": "questions",
-          "start": 741.345,
-          "end": 741.728
+          "start": 740.573,
+          "end": 740.956
         },
         {
           "w": "à",
-          "start": 741.751,
-          "end": 741.774
+          "start": 740.979,
+          "end": 741.002
         },
         {
           "w": "me",
-          "start": 741.821,
-          "end": 741.902
+          "start": 741.049,
+          "end": 741.13
         },
         {
           "w": "poser?",
-          "start": 741.949,
-          "end": 742.615
+          "start": 741.177,
+          "end": 741.843
         }
       ],
       "speaker": "Yahweh",
@@ -9704,18 +9704,18 @@
     },
     {
       "text": "D’où venez-vous?",
-      "start": 743.515,
-      "end": 744.629,
+      "start": 742.743,
+      "end": 743.857,
       "words": [
         {
           "w": "D’où",
-          "start": 743.515,
-          "end": 743.747
+          "start": 742.743,
+          "end": 742.975
         },
         {
           "w": "venez-vous?",
-          "start": 743.805,
-          "end": 744.629
+          "start": 743.033,
+          "end": 743.857
         }
       ],
       "speaker": "Raël",
@@ -9724,138 +9724,138 @@
     },
     {
       "text": "D’une lointaine planète dont je ne vous dirai rien de peur que, si les hommes de la Terre n’étaient pas sages, ils ne troublent notre tranquillité.",
-      "start": 745.529,
-      "end": 754.165,
+      "start": 744.757,
+      "end": 753.393,
       "words": [
         {
           "w": "D’une",
-          "start": 745.529,
-          "end": 745.808
+          "start": 744.757,
+          "end": 745.036
         },
         {
           "w": "lointaine",
-          "start": 745.831,
-          "end": 746.26
+          "start": 745.059,
+          "end": 745.488
         },
         {
           "w": "planète",
-          "start": 746.284,
-          "end": 746.806
+          "start": 745.512,
+          "end": 746.034
         },
         {
           "w": "dont",
-          "start": 746.853,
-          "end": 747.05
+          "start": 746.081,
+          "end": 746.278
         },
         {
           "w": "je",
-          "start": 747.085,
-          "end": 747.166
+          "start": 746.313,
+          "end": 746.394
         },
         {
           "w": "ne",
-          "start": 747.201,
-          "end": 747.247
+          "start": 746.429,
+          "end": 746.475
         },
         {
           "w": "vous",
-          "start": 747.282,
-          "end": 747.387
+          "start": 746.51,
+          "end": 746.615
         },
         {
           "w": "dirai",
-          "start": 747.41,
-          "end": 747.654
+          "start": 746.638,
+          "end": 746.882
         },
         {
           "w": "rien",
-          "start": 747.712,
-          "end": 748.048
+          "start": 746.94,
+          "end": 747.276
         },
         {
           "w": "de",
-          "start": 748.373,
-          "end": 748.501
+          "start": 747.601,
+          "end": 747.729
         },
         {
           "w": "peur",
-          "start": 748.571,
-          "end": 748.78
+          "start": 747.799,
+          "end": 748.008
         },
         {
           "w": "que,",
-          "start": 748.861,
-          "end": 749.186
+          "start": 748.089,
+          "end": 748.414
         },
         {
           "w": "si",
-          "start": 749.36,
-          "end": 749.511
+          "start": 748.588,
+          "end": 748.739
         },
         {
           "w": "les",
-          "start": 749.569,
-          "end": 749.697
+          "start": 748.797,
+          "end": 748.925
         },
         {
           "w": "hommes",
-          "start": 749.767,
-          "end": 749.929
+          "start": 748.995,
+          "end": 749.157
         },
         {
           "w": "de",
-          "start": 749.952,
-          "end": 750.01
+          "start": 749.18,
+          "end": 749.238
         },
         {
           "w": "la",
-          "start": 750.057,
-          "end": 750.138
+          "start": 749.285,
+          "end": 749.366
         },
         {
           "w": "Terre",
-          "start": 750.219,
-          "end": 750.44
+          "start": 749.447,
+          "end": 749.668
         },
         {
           "w": "n’étaient",
-          "start": 750.463,
-          "end": 750.835
+          "start": 749.691,
+          "end": 750.063
         },
         {
           "w": "pas",
-          "start": 750.951,
-          "end": 751.137
+          "start": 750.179,
+          "end": 750.365
         },
         {
           "w": "sages,",
-          "start": 751.16,
-          "end": 751.671
+          "start": 750.388,
+          "end": 750.899
         },
         {
           "w": "ils",
-          "start": 751.996,
-          "end": 752.158
+          "start": 751.224,
+          "end": 751.386
         },
         {
           "w": "ne",
-          "start": 752.182,
-          "end": 752.274
+          "start": 751.41,
+          "end": 751.502
         },
         {
           "w": "troublent",
-          "start": 752.332,
-          "end": 752.727
+          "start": 751.56,
+          "end": 751.955
         },
         {
           "w": "notre",
-          "start": 752.878,
-          "end": 753.157
+          "start": 752.106,
+          "end": 752.385
         },
         {
           "w": "tranquillité.",
-          "start": 753.203,
-          "end": 754.165
+          "start": 752.431,
+          "end": 753.393
         }
       ],
       "speaker": "Yahweh",
@@ -9864,23 +9864,23 @@
     },
     {
       "text": "C’est très loin?",
-      "start": 755.065,
-      "end": 756.226,
+      "start": 754.293,
+      "end": 755.454,
       "words": [
         {
           "w": "C’est",
-          "start": 755.065,
-          "end": 755.309
+          "start": 754.293,
+          "end": 754.537
         },
         {
           "w": "très",
-          "start": 755.344,
-          "end": 755.576
+          "start": 754.572,
+          "end": 754.804
         },
         {
           "w": "loin?",
-          "start": 755.599,
-          "end": 756.226
+          "start": 754.827,
+          "end": 755.454
         }
       ],
       "speaker": "Raël",
@@ -9889,128 +9889,128 @@
     },
     {
       "text": "Très loin; lorsque je vous dirai la distance, vous comprendrez que vous ne pouvez pas y aller avec vos connaissances techniques et scientifiques actuelles.",
-      "start": 757.126,
-      "end": 764.976,
+      "start": 756.354,
+      "end": 764.204,
       "words": [
         {
           "w": "Très",
-          "start": 757.126,
-          "end": 757.37
+          "start": 756.354,
+          "end": 756.598
         },
         {
           "w": "loin;",
-          "start": 757.393,
-          "end": 757.718
+          "start": 756.621,
+          "end": 756.946
         },
         {
           "w": "lorsque",
-          "start": 758.101,
-          "end": 758.391
+          "start": 757.329,
+          "end": 757.619
         },
         {
           "w": "je",
-          "start": 758.438,
-          "end": 758.508
+          "start": 757.666,
+          "end": 757.736
         },
         {
           "w": "vous",
-          "start": 758.554,
-          "end": 758.659
+          "start": 757.782,
+          "end": 757.887
         },
         {
           "w": "dirai",
-          "start": 758.682,
-          "end": 758.891
+          "start": 757.91,
+          "end": 758.119
         },
         {
           "w": "la",
-          "start": 758.926,
-          "end": 758.984
+          "start": 758.154,
+          "end": 758.212
         },
         {
           "w": "distance,",
-          "start": 759.042,
-          "end": 759.692
+          "start": 758.27,
+          "end": 758.92
         },
         {
           "w": "vous",
-          "start": 759.866,
-          "end": 760.017
+          "start": 759.094,
+          "end": 759.245
         },
         {
           "w": "comprendrez",
-          "start": 760.04,
-          "end": 760.551
+          "start": 759.268,
+          "end": 759.779
         },
         {
           "w": "que",
-          "start": 760.597,
-          "end": 760.69
+          "start": 759.825,
+          "end": 759.918
         },
         {
           "w": "vous",
-          "start": 760.737,
-          "end": 760.864
+          "start": 759.965,
+          "end": 760.092
         },
         {
           "w": "ne",
-          "start": 760.888,
-          "end": 760.957
+          "start": 760.116,
+          "end": 760.185
         },
         {
           "w": "pouvez",
-          "start": 761.015,
-          "end": 761.329
+          "start": 760.243,
+          "end": 760.557
         },
         {
           "w": "pas",
-          "start": 761.375,
-          "end": 761.549
+          "start": 760.603,
+          "end": 760.777
         },
         {
           "w": "y",
-          "start": 761.596,
-          "end": 761.642
+          "start": 760.824,
+          "end": 760.87
         },
         {
           "w": "aller",
-          "start": 761.689,
-          "end": 761.886
+          "start": 760.917,
+          "end": 761.114
         },
         {
           "w": "avec",
-          "start": 761.909,
-          "end": 762.083
+          "start": 761.137,
+          "end": 761.311
         },
         {
           "w": "vos",
-          "start": 762.142,
-          "end": 762.246
+          "start": 761.37,
+          "end": 761.474
         },
         {
           "w": "connaissances",
-          "start": 762.269,
-          "end": 762.757
+          "start": 761.497,
+          "end": 761.985
         },
         {
           "w": "techniques",
-          "start": 762.78,
-          "end": 763.256
+          "start": 762.008,
+          "end": 762.484
         },
         {
           "w": "et",
-          "start": 763.407,
-          "end": 763.558
+          "start": 762.635,
+          "end": 762.786
         },
         {
           "w": "scientifiques",
-          "start": 763.593,
-          "end": 764.196
+          "start": 762.821,
+          "end": 763.424
         },
         {
           "w": "actuelles.",
-          "start": 764.243,
-          "end": 764.976
+          "start": 763.471,
+          "end": 764.204
         }
       ],
       "speaker": "Yahweh",
@@ -10019,23 +10019,23 @@
     },
     {
       "text": "Comment vous appelez-vous?",
-      "start": 765.876,
-      "end": 767.176,
+      "start": 765.104,
+      "end": 766.404,
       "words": [
         {
           "w": "Comment",
-          "start": 765.876,
-          "end": 766.178
+          "start": 765.104,
+          "end": 765.406
         },
         {
           "w": "vous",
-          "start": 766.213,
-          "end": 766.329
+          "start": 765.441,
+          "end": 765.557
         },
         {
           "w": "appelez-vous?",
-          "start": 766.387,
-          "end": 767.176
+          "start": 765.615,
+          "end": 766.404
         }
       ],
       "speaker": "Raël",
@@ -10044,93 +10044,93 @@
     },
     {
       "text": "Nous sommes des hommes comme vous et nous vivons sur une planète assez semblable à la Terre.",
-      "start": 768.076,
-      "end": 773.153,
+      "start": 767.304,
+      "end": 772.381,
       "words": [
         {
           "w": "Nous",
-          "start": 768.076,
-          "end": 768.273
+          "start": 767.304,
+          "end": 767.501
         },
         {
           "w": "sommes",
-          "start": 768.297,
-          "end": 768.482
+          "start": 767.525,
+          "end": 767.71
         },
         {
           "w": "des",
-          "start": 768.506,
-          "end": 768.656
+          "start": 767.734,
+          "end": 767.884
         },
         {
           "w": "hommes",
-          "start": 768.738,
-          "end": 768.947
+          "start": 767.966,
+          "end": 768.175
         },
         {
           "w": "comme",
-          "start": 768.97,
-          "end": 769.179
+          "start": 768.198,
+          "end": 768.407
         },
         {
           "w": "vous",
-          "start": 769.214,
-          "end": 769.527
+          "start": 768.442,
+          "end": 768.755
         },
         {
           "w": "et",
-          "start": 769.852,
-          "end": 769.98
+          "start": 769.08,
+          "end": 769.208
         },
         {
           "w": "nous",
-          "start": 770.026,
-          "end": 770.154
+          "start": 769.254,
+          "end": 769.382
         },
         {
           "w": "vivons",
-          "start": 770.177,
-          "end": 770.502
+          "start": 769.405,
+          "end": 769.73
         },
         {
           "w": "sur",
-          "start": 770.526,
-          "end": 770.665
+          "start": 769.754,
+          "end": 769.893
         },
         {
           "w": "une",
-          "start": 770.711,
-          "end": 770.816
+          "start": 769.939,
+          "end": 770.044
         },
         {
           "w": "planète",
-          "start": 770.839,
-          "end": 771.315
+          "start": 770.067,
+          "end": 770.543
         },
         {
           "w": "assez",
-          "start": 771.385,
-          "end": 771.745
+          "start": 770.613,
+          "end": 770.973
         },
         {
           "w": "semblable",
-          "start": 771.791,
-          "end": 772.29
+          "start": 771.019,
+          "end": 771.518
         },
         {
           "w": "à",
-          "start": 772.314,
-          "end": 772.337
+          "start": 771.542,
+          "end": 771.565
         },
         {
           "w": "la",
-          "start": 772.372,
-          "end": 772.43
+          "start": 771.6,
+          "end": 771.658
         },
         {
           "w": "Terre.",
-          "start": 772.523,
-          "end": 773.153
+          "start": 771.751,
+          "end": 772.381
         }
       ],
       "speaker": "Yahweh",
@@ -10139,53 +10139,53 @@
     },
     {
       "text": "Combien de temps mettez-vous pour venir sur la Terre?",
-      "start": 774.053,
-      "end": 777.254,
+      "start": 773.281,
+      "end": 776.482,
       "words": [
         {
           "w": "Combien",
-          "start": 774.053,
-          "end": 774.471
+          "start": 773.281,
+          "end": 773.699
         },
         {
           "w": "de",
-          "start": 774.517,
-          "end": 774.599
+          "start": 773.745,
+          "end": 773.827
         },
         {
           "w": "temps",
-          "start": 774.68,
-          "end": 774.947
+          "start": 773.908,
+          "end": 774.175
         },
         {
           "w": "mettez-vous",
-          "start": 774.982,
-          "end": 775.562
+          "start": 774.21,
+          "end": 774.79
         },
         {
           "w": "pour",
-          "start": 775.597,
-          "end": 775.748
+          "start": 774.825,
+          "end": 774.976
         },
         {
           "w": "venir",
-          "start": 775.806,
-          "end": 776.178
+          "start": 775.034,
+          "end": 775.406
         },
         {
           "w": "sur",
-          "start": 776.236,
-          "end": 776.398
+          "start": 775.464,
+          "end": 775.626
         },
         {
           "w": "la",
-          "start": 776.445,
-          "end": 776.526
+          "start": 775.673,
+          "end": 775.754
         },
         {
           "w": "Terre?",
-          "start": 776.607,
-          "end": 777.254
+          "start": 775.835,
+          "end": 776.482
         }
       ],
       "speaker": "Raël",
@@ -10194,28 +10194,28 @@
     },
     {
       "text": "Le temps d’y penser.",
-      "start": 778.154,
-      "end": 779.501,
+      "start": 777.382,
+      "end": 778.729,
       "words": [
         {
           "w": "Le",
-          "start": 778.154,
-          "end": 778.317
+          "start": 777.382,
+          "end": 777.545
         },
         {
           "w": "temps",
-          "start": 778.386,
-          "end": 778.56
+          "start": 777.614,
+          "end": 777.788
         },
         {
           "w": "d’y",
-          "start": 778.584,
-          "end": 778.676
+          "start": 777.812,
+          "end": 777.904
         },
         {
           "w": "penser.",
-          "start": 778.734,
-          "end": 779.501
+          "start": 777.962,
+          "end": 778.729
         }
       ],
       "speaker": "Yahweh",
@@ -10224,33 +10224,33 @@
     },
     {
       "text": "Pourquoi venez-vous sur la Terre?",
-      "start": 780.401,
-      "end": 782.119,
+      "start": 779.629,
+      "end": 781.347,
       "words": [
         {
           "w": "Pourquoi",
-          "start": 780.401,
-          "end": 780.784
+          "start": 779.629,
+          "end": 780.012
         },
         {
           "w": "venez-vous",
-          "start": 780.819,
-          "end": 781.214
+          "start": 780.047,
+          "end": 780.442
         },
         {
           "w": "sur",
-          "start": 781.237,
-          "end": 781.353
+          "start": 780.465,
+          "end": 780.581
         },
         {
           "w": "la",
-          "start": 781.388,
-          "end": 781.469
+          "start": 780.616,
+          "end": 780.697
         },
         {
           "w": "Terre?",
-          "start": 781.539,
-          "end": 782.119
+          "start": 780.767,
+          "end": 781.347
         }
       ],
       "speaker": "Raël",
@@ -10259,63 +10259,63 @@
     },
     {
       "text": "Pour voir où en sont les hommes et veiller sur eux.",
-      "start": 783.019,
-      "end": 785.422,
+      "start": 782.247,
+      "end": 784.65,
       "words": [
         {
           "w": "Pour",
-          "start": 783.019,
-          "end": 783.228
+          "start": 782.247,
+          "end": 782.456
         },
         {
           "w": "voir",
-          "start": 783.286,
-          "end": 783.553
+          "start": 782.514,
+          "end": 782.781
         },
         {
           "w": "où",
-          "start": 783.623,
-          "end": 783.727
+          "start": 782.851,
+          "end": 782.955
         },
         {
           "w": "en",
-          "start": 783.785,
-          "end": 783.832
+          "start": 783.013,
+          "end": 783.06
         },
         {
           "w": "sont",
-          "start": 783.901,
-          "end": 784.052
+          "start": 783.129,
+          "end": 783.28
         },
         {
           "w": "les",
-          "start": 784.076,
-          "end": 784.203
+          "start": 783.304,
+          "end": 783.431
         },
         {
           "w": "hommes",
-          "start": 784.273,
-          "end": 784.482
+          "start": 783.501,
+          "end": 783.71
         },
         {
           "w": "et",
-          "start": 784.517,
-          "end": 784.621
+          "start": 783.745,
+          "end": 783.849
         },
         {
           "w": "veiller",
-          "start": 784.668,
-          "end": 784.923
+          "start": 783.896,
+          "end": 784.151
         },
         {
           "w": "sur",
-          "start": 784.969,
-          "end": 785.178
+          "start": 784.197,
+          "end": 784.406
         },
         {
           "w": "eux.",
-          "start": 785.202,
-          "end": 785.422
+          "start": 784.43,
+          "end": 784.65
         }
       ],
       "speaker": "Yahweh",
@@ -10324,43 +10324,43 @@
     },
     {
       "text": "Ils sont l’avenir, nous sommes le passé.",
-      "start": 785.863,
-      "end": 788.175,
+      "start": 785.091,
+      "end": 787.403,
       "words": [
         {
           "w": "Ils",
-          "start": 785.863,
-          "end": 786.072
+          "start": 785.091,
+          "end": 785.3
         },
         {
           "w": "sont",
-          "start": 786.096,
-          "end": 786.247
+          "start": 785.324,
+          "end": 785.475
         },
         {
           "w": "l’avenir,",
-          "start": 786.27,
-          "end": 786.85
+          "start": 785.498,
+          "end": 786.078
         },
         {
           "w": "nous",
-          "start": 787.001,
-          "end": 787.164
+          "start": 786.229,
+          "end": 786.392
         },
         {
           "w": "sommes",
-          "start": 787.199,
-          "end": 787.419
+          "start": 786.427,
+          "end": 786.647
         },
         {
           "w": "le",
-          "start": 787.442,
-          "end": 787.5
+          "start": 786.67,
+          "end": 786.728
         },
         {
           "w": "passé.",
-          "start": 787.547,
-          "end": 788.175
+          "start": 786.775,
+          "end": 787.403
         }
       ],
       "speaker": "Yahweh",
@@ -10369,18 +10369,18 @@
     },
     {
       "text": "Êtes-vous nombreux?",
-      "start": 789.075,
-      "end": 790.329,
+      "start": 788.303,
+      "end": 789.557,
       "words": [
         {
           "w": "Êtes-vous",
-          "start": 789.075,
-          "end": 789.458
+          "start": 788.303,
+          "end": 788.686
         },
         {
           "w": "nombreux?",
-          "start": 789.505,
-          "end": 790.329
+          "start": 788.733,
+          "end": 789.557
         }
       ],
       "speaker": "Raël",
@@ -10389,28 +10389,28 @@
     },
     {
       "text": "Plus nombreux que vous.",
-      "start": 791.229,
-      "end": 792.575,
+      "start": 790.457,
+      "end": 791.803,
       "words": [
         {
           "w": "Plus",
-          "start": 791.229,
-          "end": 791.484
+          "start": 790.457,
+          "end": 790.712
         },
         {
           "w": "nombreux",
-          "start": 791.519,
-          "end": 791.868
+          "start": 790.747,
+          "end": 791.096
         },
         {
           "w": "que",
-          "start": 791.902,
-          "end": 792.007
+          "start": 791.13,
+          "end": 791.235
         },
         {
           "w": "vous.",
-          "start": 792.065,
-          "end": 792.575
+          "start": 791.293,
+          "end": 791.803
         }
       ],
       "speaker": "Yahweh",
@@ -10419,43 +10419,43 @@
     },
     {
       "text": "J’aimerais aller sur votre planète, le pourrais-je?",
-      "start": 793.475,
-      "end": 796.308,
+      "start": 792.703,
+      "end": 795.536,
       "words": [
         {
           "w": "J’aimerais",
-          "start": 793.475,
-          "end": 793.916
+          "start": 792.703,
+          "end": 793.144
         },
         {
           "w": "aller",
-          "start": 793.974,
-          "end": 794.241
+          "start": 793.202,
+          "end": 793.469
         },
         {
           "w": "sur",
-          "start": 794.276,
-          "end": 794.392
+          "start": 793.504,
+          "end": 793.62
         },
         {
           "w": "votre",
-          "start": 794.439,
-          "end": 794.613
+          "start": 793.667,
+          "end": 793.841
         },
         {
           "w": "planète,",
-          "start": 794.822,
-          "end": 795.344
+          "start": 794.05,
+          "end": 794.572
         },
         {
           "w": "le",
-          "start": 795.367,
-          "end": 795.437
+          "start": 794.595,
+          "end": 794.665
         },
         {
           "w": "pourrais-je?",
-          "start": 795.472,
-          "end": 796.308
+          "start": 794.7,
+          "end": 795.536
         }
       ],
       "speaker": "Raël",
@@ -10464,13 +10464,13 @@
     },
     {
       "text": "Non.",
-      "start": 797.208,
-      "end": 797.603,
+      "start": 796.436,
+      "end": 796.831,
       "words": [
         {
           "w": "Non.",
-          "start": 797.208,
-          "end": 797.603
+          "start": 796.436,
+          "end": 796.831
         }
       ],
       "speaker": "Yahweh",
@@ -10479,43 +10479,43 @@
     },
     {
       "text": "D’abord vous ne pourriez pas y vivre.",
-      "start": 798.114,
-      "end": 800.238,
+      "start": 797.342,
+      "end": 799.466,
       "words": [
         {
           "w": "D’abord",
-          "start": 798.114,
-          "end": 798.624
+          "start": 797.342,
+          "end": 797.852
         },
         {
           "w": "vous",
-          "start": 798.799,
-          "end": 798.973
+          "start": 798.027,
+          "end": 798.201
         },
         {
           "w": "ne",
-          "start": 798.996,
-          "end": 799.077
+          "start": 798.224,
+          "end": 798.305
         },
         {
           "w": "pourriez",
-          "start": 799.124,
-          "end": 799.426
+          "start": 798.352,
+          "end": 798.654
         },
         {
           "w": "pas",
-          "start": 799.472,
-          "end": 799.634
+          "start": 798.7,
+          "end": 798.862
         },
         {
           "w": "y",
-          "start": 799.658,
-          "end": 799.693
+          "start": 798.886,
+          "end": 798.921
         },
         {
           "w": "vivre.",
-          "start": 799.762,
-          "end": 800.238
+          "start": 798.99,
+          "end": 799.466
         }
       ],
       "speaker": "Yahweh",
@@ -10524,93 +10524,93 @@
     },
     {
       "text": "L’atmosphère est très différente de la vôtre et vous n’êtes pas assez entraîné pour supporter le voyage.",
-      "start": 800.563,
-      "end": 805.572,
+      "start": 799.791,
+      "end": 804.801,
       "words": [
         {
           "w": "L’atmosphère",
-          "start": 800.563,
-          "end": 801.179
+          "start": 799.791,
+          "end": 800.407
         },
         {
           "w": "est",
-          "start": 801.237,
-          "end": 801.353
+          "start": 800.465,
+          "end": 800.581
         },
         {
           "w": "très",
-          "start": 801.388,
-          "end": 801.562
+          "start": 800.616,
+          "end": 800.79
         },
         {
           "w": "différente",
-          "start": 801.585,
-          "end": 802.015
+          "start": 800.813,
+          "end": 801.243
         },
         {
           "w": "de",
-          "start": 802.038,
-          "end": 802.096
+          "start": 801.266,
+          "end": 801.324
         },
         {
           "w": "la",
-          "start": 802.154,
-          "end": 802.212
+          "start": 801.382,
+          "end": 801.44
         },
         {
           "w": "vôtre",
-          "start": 802.27,
-          "end": 802.607
+          "start": 801.498,
+          "end": 801.835
         },
         {
           "w": "et",
-          "start": 802.781,
-          "end": 802.92
+          "start": 802.009,
+          "end": 802.148
         },
         {
           "w": "vous",
-          "start": 802.955,
-          "end": 803.059
+          "start": 802.183,
+          "end": 802.287
         },
         {
           "w": "n’êtes",
-          "start": 803.083,
-          "end": 803.257
+          "start": 802.311,
+          "end": 802.485
         },
         {
           "w": "pas",
-          "start": 803.28,
-          "end": 803.466
+          "start": 802.508,
+          "end": 802.694
         },
         {
           "w": "assez",
-          "start": 803.535,
-          "end": 803.721
+          "start": 802.763,
+          "end": 802.949
         },
         {
           "w": "entraîné",
-          "start": 803.756,
-          "end": 804.139
+          "start": 802.984,
+          "end": 803.367
         },
         {
           "w": "pour",
-          "start": 804.197,
-          "end": 804.313
+          "start": 803.425,
+          "end": 803.541
         },
         {
           "w": "supporter",
-          "start": 804.36,
-          "end": 804.766
+          "start": 803.588,
+          "end": 803.994
         },
         {
           "w": "le",
-          "start": 804.789,
-          "end": 804.847
+          "start": 804.017,
+          "end": 804.075
         },
         {
           "w": "voyage.",
-          "start": 804.894,
-          "end": 805.572
+          "start": 804.122,
+          "end": 804.801
         }
       ],
       "speaker": "Yahweh",
@@ -10619,28 +10619,28 @@
     },
     {
       "text": "Pourquoi nous rencontrer ici?",
-      "start": 806.472,
-      "end": 808.237,
+      "start": 805.701,
+      "end": 807.465,
       "words": [
         {
           "w": "Pourquoi",
-          "start": 806.472,
-          "end": 806.832
+          "start": 805.701,
+          "end": 806.061
         },
         {
           "w": "nous",
-          "start": 806.867,
-          "end": 806.983
+          "start": 806.096,
+          "end": 806.212
         },
         {
           "w": "rencontrer",
-          "start": 807.006,
-          "end": 807.47
+          "start": 806.235,
+          "end": 806.699
         },
         {
           "w": "ici?",
-          "start": 807.529,
-          "end": 808.237
+          "start": 806.758,
+          "end": 807.465
         }
       ],
       "speaker": "Raël",
@@ -10649,93 +10649,93 @@
     },
     {
       "text": "Parce que le cratère d’un volcan est un lieu idéal pour être à l’abri des regards importuns.",
-      "start": 809.137,
-      "end": 814.501,
+      "start": 808.365,
+      "end": 813.729,
       "words": [
         {
           "w": "Parce",
-          "start": 809.137,
-          "end": 809.381
+          "start": 808.365,
+          "end": 808.609
         },
         {
           "w": "que",
-          "start": 809.404,
-          "end": 809.485
+          "start": 808.632,
+          "end": 808.713
         },
         {
           "w": "le",
-          "start": 809.52,
-          "end": 809.59
+          "start": 808.748,
+          "end": 808.818
         },
         {
           "w": "cratère",
-          "start": 809.636,
-          "end": 810.077
+          "start": 808.864,
+          "end": 809.305
         },
         {
           "w": "d’un",
-          "start": 810.101,
-          "end": 810.217
+          "start": 809.329,
+          "end": 809.445
         },
         {
           "w": "volcan",
-          "start": 810.263,
-          "end": 810.681
+          "start": 809.491,
+          "end": 809.909
         },
         {
           "w": "est",
-          "start": 810.96,
-          "end": 811.157
+          "start": 810.188,
+          "end": 810.385
         },
         {
           "w": "un",
-          "start": 811.25,
-          "end": 811.308
+          "start": 810.478,
+          "end": 810.536
         },
         {
           "w": "lieu",
-          "start": 811.366,
-          "end": 811.552
+          "start": 810.594,
+          "end": 810.78
         },
         {
           "w": "idéal",
-          "start": 811.668,
-          "end": 812.237
+          "start": 810.896,
+          "end": 811.465
         },
         {
           "w": "pour",
-          "start": 812.318,
-          "end": 812.516
+          "start": 811.546,
+          "end": 811.744
         },
         {
           "w": "être",
-          "start": 812.574,
-          "end": 812.748
+          "start": 811.802,
+          "end": 811.976
         },
         {
           "w": "à",
-          "start": 812.771,
-          "end": 812.794
+          "start": 811.999,
+          "end": 812.022
         },
         {
           "w": "l’abri",
-          "start": 812.841,
-          "end": 813.189
+          "start": 812.069,
+          "end": 812.417
         },
         {
           "w": "des",
-          "start": 813.247,
-          "end": 813.34
+          "start": 812.475,
+          "end": 812.568
         },
         {
           "w": "regards",
-          "start": 813.375,
-          "end": 813.735
+          "start": 812.603,
+          "end": 812.963
         },
         {
           "w": "importuns.",
-          "start": 813.804,
-          "end": 814.501
+          "start": 813.032,
+          "end": 813.729
         }
       ],
       "speaker": "Yahweh",
@@ -10744,28 +10744,28 @@
     },
     {
       "text": "Maintenant je vais repartir.",
-      "start": 815.801,
-      "end": 817.206,
+      "start": 815.029,
+      "end": 816.434,
       "words": [
         {
           "w": "Maintenant",
-          "start": 815.801,
-          "end": 816.207
+          "start": 815.029,
+          "end": 815.435
         },
         {
           "w": "je",
-          "start": 816.242,
-          "end": 816.312
+          "start": 815.47,
+          "end": 815.54
         },
         {
           "w": "vais",
-          "start": 816.358,
-          "end": 816.463
+          "start": 815.586,
+          "end": 815.691
         },
         {
           "w": "repartir.",
-          "start": 816.486,
-          "end": 817.206
+          "start": 815.714,
+          "end": 816.434
         }
       ],
       "speaker": "Yahweh",
@@ -10774,88 +10774,88 @@
     },
     {
       "text": "Revenez demain avec la Bible, à la même heure, et amenez de quoi prendre des notes.",
-      "start": 817.717,
-      "end": 822.256,
+      "start": 816.945,
+      "end": 821.484,
       "words": [
         {
           "w": "Revenez",
-          "start": 817.717,
-          "end": 818.065
+          "start": 816.945,
+          "end": 817.293
         },
         {
           "w": "demain",
-          "start": 818.112,
-          "end": 818.379
+          "start": 817.34,
+          "end": 817.607
         },
         {
           "w": "avec",
-          "start": 818.413,
-          "end": 818.588
+          "start": 817.641,
+          "end": 817.816
         },
         {
           "w": "la",
-          "start": 818.657,
-          "end": 818.715
+          "start": 817.885,
+          "end": 817.943
         },
         {
           "w": "Bible,",
-          "start": 818.773,
-          "end": 819.145
+          "start": 818.001,
+          "end": 818.373
         },
         {
           "w": "à",
-          "start": 819.273,
-          "end": 819.319
+          "start": 818.501,
+          "end": 818.547
         },
         {
           "w": "la",
-          "start": 819.389,
-          "end": 819.447
+          "start": 818.617,
+          "end": 818.675
         },
         {
           "w": "même",
-          "start": 819.505,
-          "end": 819.725
+          "start": 818.733,
+          "end": 818.953
         },
         {
           "w": "heure,",
-          "start": 819.749,
-          "end": 820.108
+          "start": 818.977,
+          "end": 819.336
         },
         {
           "w": "et",
-          "start": 820.317,
-          "end": 820.492
+          "start": 819.545,
+          "end": 819.72
         },
         {
           "w": "amenez",
-          "start": 820.526,
-          "end": 820.817
+          "start": 819.754,
+          "end": 820.045
         },
         {
           "w": "de",
-          "start": 820.863,
-          "end": 820.944
+          "start": 820.091,
+          "end": 820.172
         },
         {
           "w": "quoi",
-          "start": 821.002,
-          "end": 821.211
+          "start": 820.23,
+          "end": 820.439
         },
         {
           "w": "prendre",
-          "start": 821.258,
-          "end": 821.594
+          "start": 820.486,
+          "end": 820.822
         },
         {
           "w": "des",
-          "start": 821.641,
-          "end": 821.745
+          "start": 820.869,
+          "end": 820.973
         },
         {
           "w": "notes.",
-          "start": 821.78,
-          "end": 822.256
+          "start": 821.008,
+          "end": 821.484
         }
       ],
       "speaker": "Yahweh",
@@ -10864,108 +10864,108 @@
     },
     {
       "text": "N’apportez avec vous rien de métallique et ne parlez à personne de nos entretiens sinon nous ne nous reverrons pas.",
-      "start": 822.697,
-      "end": 829.3,
+      "start": 821.925,
+      "end": 828.528,
       "words": [
         {
           "w": "N’apportez",
-          "start": 822.697,
-          "end": 823.173
+          "start": 821.925,
+          "end": 822.401
         },
         {
           "w": "avec",
-          "start": 823.197,
-          "end": 823.394
+          "start": 822.425,
+          "end": 822.622
         },
         {
           "w": "vous",
-          "start": 823.475,
-          "end": 823.754
+          "start": 822.703,
+          "end": 822.982
         },
         {
           "w": "rien",
-          "start": 823.963,
-          "end": 824.218
+          "start": 823.191,
+          "end": 823.446
         },
         {
           "w": "de",
-          "start": 824.265,
-          "end": 824.334
+          "start": 823.493,
+          "end": 823.562
         },
         {
           "w": "métallique",
-          "start": 824.381,
-          "end": 824.961
+          "start": 823.609,
+          "end": 824.189
         },
         {
           "w": "et",
-          "start": 825.112,
-          "end": 825.251
+          "start": 824.34,
+          "end": 824.479
         },
         {
           "w": "ne",
-          "start": 825.298,
-          "end": 825.379
+          "start": 824.526,
+          "end": 824.607
         },
         {
           "w": "parlez",
-          "start": 825.426,
-          "end": 825.693
+          "start": 824.654,
+          "end": 824.921
         },
         {
           "w": "à",
-          "start": 825.739,
-          "end": 825.762
+          "start": 824.967,
+          "end": 824.99
         },
         {
           "w": "personne",
-          "start": 825.832,
-          "end": 826.308
+          "start": 825.06,
+          "end": 825.536
         },
         {
           "w": "de",
-          "start": 826.331,
-          "end": 826.401
+          "start": 825.559,
+          "end": 825.629
         },
         {
           "w": "nos",
-          "start": 826.459,
-          "end": 826.587
+          "start": 825.687,
+          "end": 825.815
         },
         {
           "w": "entretiens",
-          "start": 826.645,
-          "end": 827.167
+          "start": 825.873,
+          "end": 826.395
         },
         {
           "w": "sinon",
-          "start": 827.411,
-          "end": 827.864
+          "start": 826.639,
+          "end": 827.092
         },
         {
           "w": "nous",
-          "start": 827.98,
-          "end": 828.131
+          "start": 827.208,
+          "end": 827.359
         },
         {
           "w": "ne",
-          "start": 828.154,
-          "end": 828.224
+          "start": 827.382,
+          "end": 827.452
         },
         {
           "w": "nous",
-          "start": 828.27,
-          "end": 828.398
+          "start": 827.498,
+          "end": 827.626
         },
         {
           "w": "reverrons",
-          "start": 828.433,
-          "end": 828.816
+          "start": 827.661,
+          "end": 828.044
         },
         {
           "w": "pas.",
-          "start": 828.85,
-          "end": 829.3
+          "start": 828.078,
+          "end": 828.528
         }
       ],
       "speaker": "Yahweh",
@@ -10974,98 +10974,98 @@
     },
     {
       "text": "Il me laissa redescendre par le petit escalier, me rendit mon manteau et me salua de la main.",
-      "start": 830.2,
-      "end": 835.32,
+      "start": 829.428,
+      "end": 834.548,
       "words": [
         {
           "w": "Il",
-          "start": 830.2,
-          "end": 830.316
+          "start": 829.428,
+          "end": 829.544
         },
         {
           "w": "me",
-          "start": 830.351,
-          "end": 830.432
+          "start": 829.579,
+          "end": 829.66
         },
         {
           "w": "laissa",
-          "start": 830.467,
-          "end": 830.711
+          "start": 829.695,
+          "end": 829.939
         },
         {
           "w": "redescendre",
-          "start": 830.769,
-          "end": 831.268
+          "start": 829.997,
+          "end": 830.496
         },
         {
           "w": "par",
-          "start": 831.315,
-          "end": 831.431
+          "start": 830.543,
+          "end": 830.659
         },
         {
           "w": "le",
-          "start": 831.454,
-          "end": 831.5
+          "start": 830.682,
+          "end": 830.728
         },
         {
           "w": "petit",
-          "start": 831.547,
-          "end": 831.756
+          "start": 830.775,
+          "end": 830.984
         },
         {
           "w": "escalier,",
-          "start": 831.802,
-          "end": 832.359
+          "start": 831.03,
+          "end": 831.587
         },
         {
           "w": "me",
-          "start": 832.731,
-          "end": 832.824
+          "start": 831.959,
+          "end": 832.052
         },
         {
           "w": "rendit",
-          "start": 832.882,
-          "end": 833.126
+          "start": 832.11,
+          "end": 832.354
         },
         {
           "w": "mon",
-          "start": 833.149,
-          "end": 833.253
+          "start": 832.377,
+          "end": 832.481
         },
         {
           "w": "manteau",
-          "start": 833.3,
-          "end": 833.648
+          "start": 832.528,
+          "end": 832.876
         },
         {
           "w": "et",
-          "start": 834.229,
-          "end": 834.368
+          "start": 833.457,
+          "end": 833.596
         },
         {
           "w": "me",
-          "start": 834.403,
-          "end": 834.484
+          "start": 833.631,
+          "end": 833.712
         },
         {
           "w": "salua",
-          "start": 834.531,
-          "end": 834.832
+          "start": 833.759,
+          "end": 834.06
         },
         {
           "w": "de",
-          "start": 834.879,
-          "end": 834.937
+          "start": 834.107,
+          "end": 834.165
         },
         {
           "w": "la",
-          "start": 834.972,
-          "end": 835.03
+          "start": 834.2,
+          "end": 834.258
         },
         {
           "w": "main.",
-          "start": 835.088,
-          "end": 835.32
+          "start": 834.316,
+          "end": 834.548
         }
       ],
       "speaker": "Narrator",
@@ -11074,173 +11074,173 @@
     },
     {
       "text": "L’escalier se replia, la trappe se referma sans le moindre bruit et, toujours sans un murmure ni le plus infime sifflement, l’appareil s’éleva doucement jusqu’à environ 400 mètres puis disparut dans la brume.",
-      "start": 836.26,
-      "end": 853.559,
+      "start": 835.488,
+      "end": 852.787,
       "words": [
         {
           "w": "L’escalier",
-          "start": 836.26,
-          "end": 836.69
+          "start": 835.488,
+          "end": 835.918
         },
         {
           "w": "se",
-          "start": 836.713,
-          "end": 836.783
+          "start": 835.941,
+          "end": 836.011
         },
         {
           "w": "replia,",
-          "start": 836.829,
-          "end": 837.421
+          "start": 836.057,
+          "end": 836.649
         },
         {
           "w": "la",
-          "start": 838.014,
-          "end": 838.106
+          "start": 837.242,
+          "end": 837.334
         },
         {
           "w": "trappe",
-          "start": 838.164,
-          "end": 838.629
+          "start": 837.392,
+          "end": 837.857
         },
         {
           "w": "se",
-          "start": 838.768,
-          "end": 838.931
+          "start": 837.996,
+          "end": 838.159
         },
         {
           "w": "referma",
-          "start": 838.977,
-          "end": 839.511
+          "start": 838.205,
+          "end": 838.739
         },
         {
           "w": "sans",
-          "start": 840.022,
-          "end": 840.254
+          "start": 839.25,
+          "end": 839.482
         },
         {
           "w": "le",
-          "start": 840.289,
-          "end": 840.347
+          "start": 839.517,
+          "end": 839.575
         },
         {
           "w": "moindre",
-          "start": 840.394,
-          "end": 840.742
+          "start": 839.622,
+          "end": 839.97
         },
         {
           "w": "bruit",
-          "start": 840.8,
-          "end": 841.09
+          "start": 840.028,
+          "end": 840.318
         },
         {
           "w": "et,",
-          "start": 841.775,
-          "end": 842.216
+          "start": 841.003,
+          "end": 841.444
         },
         {
           "w": "toujours",
-          "start": 842.797,
-          "end": 843.319
+          "start": 842.025,
+          "end": 842.547
         },
         {
           "w": "sans",
-          "start": 843.83,
-          "end": 844.097
+          "start": 843.058,
+          "end": 843.325
         },
         {
           "w": "un",
-          "start": 844.155,
-          "end": 844.19
+          "start": 843.383,
+          "end": 843.418
         },
         {
           "w": "murmure",
-          "start": 844.225,
-          "end": 844.794
+          "start": 843.453,
+          "end": 844.022
         },
         {
           "w": "ni",
-          "start": 845.386,
-          "end": 845.49
+          "start": 844.614,
+          "end": 844.718
         },
         {
           "w": "le",
-          "start": 845.525,
-          "end": 845.583
+          "start": 844.753,
+          "end": 844.811
         },
         {
           "w": "plus",
-          "start": 845.63,
-          "end": 845.781
+          "start": 844.858,
+          "end": 845.009
         },
         {
           "w": "infime",
-          "start": 845.839,
-          "end": 846.164
+          "start": 845.067,
+          "end": 845.392
         },
         {
           "w": "sifflement,",
-          "start": 846.175,
-          "end": 846.791
+          "start": 845.403,
+          "end": 846.019
         },
         {
           "w": "l’appareil",
-          "start": 847.371,
-          "end": 847.986
+          "start": 846.599,
+          "end": 847.214
         },
         {
           "w": "s’éleva",
-          "start": 848.253,
-          "end": 848.636
+          "start": 847.481,
+          "end": 847.864
         },
         {
           "w": "doucement",
-          "start": 848.683,
-          "end": 849.17
+          "start": 847.911,
+          "end": 848.398
         },
         {
           "w": "jusqu’à",
-          "start": 849.542,
-          "end": 849.809
+          "start": 848.77,
+          "end": 849.037
         },
         {
           "w": "environ",
-          "start": 849.867,
-          "end": 850.227
+          "start": 849.095,
+          "end": 849.455
         },
         {
           "w": "400",
-          "start": 850.436,
-          "end": 850.83
+          "start": 849.664,
+          "end": 850.058
         },
         {
           "w": "mètres",
-          "start": 850.888,
-          "end": 851.318
+          "start": 850.116,
+          "end": 850.546
         },
         {
           "w": "puis",
-          "start": 851.829,
-          "end": 852.026
+          "start": 851.057,
+          "end": 851.254
         },
         {
           "w": "disparut",
-          "start": 852.049,
-          "end": 852.595
+          "start": 851.277,
+          "end": 851.823
         },
         {
           "w": "dans",
-          "start": 852.618,
-          "end": 852.723
+          "start": 851.846,
+          "end": 851.951
         },
         {
           "w": "la",
-          "start": 852.746,
-          "end": 852.804
+          "start": 851.974,
+          "end": 852.032
         },
         {
           "w": "brume.",
-          "start": 852.851,
-          "end": 853.559
+          "start": 852.079,
+          "end": 852.787
         }
       ],
       "speaker": "Narrator",

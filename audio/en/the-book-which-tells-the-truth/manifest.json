@@ -6,132 +6,208 @@
   "chapters": [
     {
       "n": 1,
-      "audio_url": "audio/en/the-book-which-tells-the-truth/c1.mp3?v=b486c669719f",
+      "audio_url": "audio/en/the-book-which-tells-the-truth/c1.mp3?v=99692215bcc3",
       "timing_url": "audio/en/the-book-which-tells-the-truth/c1.timing.json",
-      "duration_seconds": 781.749,
+      "duration_seconds": 780.698,
       "paragraph_count": 65,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/en/the-book-which-tells-the-truth/c1.opus?v=11e1032aa1ce"
+          "url": "audio/en/the-book-which-tells-the-truth/c1.opus?v=c7e6d87eefa0"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/en/the-book-which-tells-the-truth/c1.mp3?v=b486c669719f"
+          "url": "audio/en/the-book-which-tells-the-truth/c1.mp3?v=99692215bcc3"
         }
       ],
-      "title": "The Meeting",
-      "ambient_url": "audio/en/the-book-which-tells-the-truth/c1.ambient.opus?v=60b657da7089"
+      "ambient_url": "audio/en/the-book-which-tells-the-truth/c1.ambient.opus?v=60b657da7089",
+      "title": "The Meeting"
     },
     {
       "n": 2,
-      "audio_url": "audio/en/the-book-which-tells-the-truth/c2.mp3?v=cf8c483b4231",
+      "audio_url": "audio/en/the-book-which-tells-the-truth/c2.mp3?v=f8cde87d57b4",
       "timing_url": "audio/en/the-book-which-tells-the-truth/c2.timing.json",
-      "duration_seconds": 1405.444,
-      "paragraph_count": 91,
+      "duration_seconds": 1386.721,
+      "paragraph_count": 90,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/en/the-book-which-tells-the-truth/c2.opus?v=30007dab81dd"
+          "url": "audio/en/the-book-which-tells-the-truth/c2.opus?v=ca8a1cfe5314"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/en/the-book-which-tells-the-truth/c2.mp3?v=cf8c483b4231"
+          "url": "audio/en/the-book-which-tells-the-truth/c2.mp3?v=f8cde87d57b4"
         }
       ],
+      "ambient_url": "audio/en/the-book-which-tells-the-truth/c2.ambient.opus?v=608a2914467d",
       "title": "The Truth",
-      "ambient_url": "audio/en/the-book-which-tells-the-truth/c2.ambient.opus?v=608a2914467d"
+      "cites": {
+        "audio_url": "audio/en/the-book-which-tells-the-truth/c2.cites.mp3?v=cf34036e1c2f",
+        "timing_url": "audio/en/the-book-which-tells-the-truth/c2.cites.timing.json",
+        "duration_seconds": 1490.409,
+        "paragraph_count": 90,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/en/the-book-which-tells-the-truth/c2.cites.opus?v=abac66ebf6e0"
+          },
+          {
+            "type": "audio/mpeg",
+            "url": "audio/en/the-book-which-tells-the-truth/c2.cites.mp3?v=cf34036e1c2f"
+          }
+        ]
+      }
     },
     {
       "n": 3,
-      "audio_url": "audio/en/the-book-which-tells-the-truth/c3.opus?v=e92615744e52",
+      "audio_url": "audio/en/the-book-which-tells-the-truth/c3.opus?v=01388a9ee1b2",
       "timing_url": "audio/en/the-book-which-tells-the-truth/c3.timing.json",
-      "duration_seconds": 3302.237,
-      "paragraph_count": 298,
+      "duration_seconds": 3210.129,
+      "paragraph_count": 290,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/en/the-book-which-tells-the-truth/c3.opus?v=e92615744e52"
+          "url": "audio/en/the-book-which-tells-the-truth/c3.opus?v=01388a9ee1b2"
         }
       ],
+      "ambient_url": "audio/en/the-book-which-tells-the-truth/c3.ambient.opus?v=d812c3f6fe6e",
       "title": "The Surveillance of the Chosen",
-      "ambient_url": "audio/en/the-book-which-tells-the-truth/c3.ambient.opus?v=d812c3f6fe6e"
+      "cites": {
+        "audio_url": "audio/en/the-book-which-tells-the-truth/c3.cites.opus?v=0c616c5c328e",
+        "timing_url": "audio/en/the-book-which-tells-the-truth/c3.cites.timing.json",
+        "duration_seconds": 3593.956,
+        "paragraph_count": 290,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/en/the-book-which-tells-the-truth/c3.cites.opus?v=0c616c5c328e"
+          }
+        ]
+      }
     },
     {
       "n": 4,
-      "audio_url": "audio/en/the-book-which-tells-the-truth/c4.mp3?v=32953a0c8382",
+      "audio_url": "audio/en/the-book-which-tells-the-truth/c4.mp3?v=1c69d1d44f93",
       "timing_url": "audio/en/the-book-which-tells-the-truth/c4.timing.json",
-      "duration_seconds": 1257.205,
-      "paragraph_count": 118,
+      "duration_seconds": 1248.715,
+      "paragraph_count": 115,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/en/the-book-which-tells-the-truth/c4.opus?v=5be1577cb582"
+          "url": "audio/en/the-book-which-tells-the-truth/c4.opus?v=a49235c3bb9c"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/en/the-book-which-tells-the-truth/c4.mp3?v=32953a0c8382"
+          "url": "audio/en/the-book-which-tells-the-truth/c4.mp3?v=1c69d1d44f93"
         }
       ],
+      "ambient_url": "audio/en/the-book-which-tells-the-truth/c4.ambient.opus?v=76b08b293add",
       "title": "The Usefulness of the Christ",
-      "ambient_url": "audio/en/the-book-which-tells-the-truth/c4.ambient.opus?v=76b08b293add"
+      "cites": {
+        "audio_url": "audio/en/the-book-which-tells-the-truth/c4.cites.mp3?v=d7152df794b3",
+        "timing_url": "audio/en/the-book-which-tells-the-truth/c4.cites.timing.json",
+        "duration_seconds": 1369.122,
+        "paragraph_count": 115,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/en/the-book-which-tells-the-truth/c4.cites.opus?v=d084e752815d"
+          },
+          {
+            "type": "audio/mpeg",
+            "url": "audio/en/the-book-which-tells-the-truth/c4.cites.mp3?v=d7152df794b3"
+          }
+        ]
+      }
     },
     {
       "n": 5,
-      "audio_url": "audio/en/the-book-which-tells-the-truth/c5.mp3?v=1f01bf6564d2",
+      "audio_url": "audio/en/the-book-which-tells-the-truth/c5.mp3?v=140090c56de8",
       "timing_url": "audio/en/the-book-which-tells-the-truth/c5.timing.json",
-      "duration_seconds": 1571.064,
-      "paragraph_count": 67,
+      "duration_seconds": 1572.548,
+      "paragraph_count": 62,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/en/the-book-which-tells-the-truth/c5.opus?v=910dc352d1cd"
+          "url": "audio/en/the-book-which-tells-the-truth/c5.opus?v=bcb1f1e804ea"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/en/the-book-which-tells-the-truth/c5.mp3?v=1f01bf6564d2"
+          "url": "audio/en/the-book-which-tells-the-truth/c5.mp3?v=140090c56de8"
         }
       ],
+      "ambient_url": "audio/en/the-book-which-tells-the-truth/c5.ambient.opus?v=e9e886df8cfc",
       "title": "The End of the World",
-      "ambient_url": "audio/en/the-book-which-tells-the-truth/c5.ambient.opus?v=e9e886df8cfc"
+      "cites": {
+        "audio_url": "audio/en/the-book-which-tells-the-truth/c5.cites.mp3?v=a10cb94f32ce",
+        "timing_url": "audio/en/the-book-which-tells-the-truth/c5.cites.timing.json",
+        "duration_seconds": 1634.521,
+        "paragraph_count": 62,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/en/the-book-which-tells-the-truth/c5.cites.opus?v=f22c67283e99"
+          },
+          {
+            "type": "audio/mpeg",
+            "url": "audio/en/the-book-which-tells-the-truth/c5.cites.mp3?v=a10cb94f32ce"
+          }
+        ]
+      }
     },
     {
       "n": 6,
-      "audio_url": "audio/en/the-book-which-tells-the-truth/c6.mp3?v=a7b3892541f6",
+      "audio_url": "audio/en/the-book-which-tells-the-truth/c6.mp3?v=9d93ccdd60da",
       "timing_url": "audio/en/the-book-which-tells-the-truth/c6.timing.json",
-      "duration_seconds": 1016.905,
-      "paragraph_count": 29,
+      "duration_seconds": 1009.63,
+      "paragraph_count": 27,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/en/the-book-which-tells-the-truth/c6.opus?v=f04f917bfd8a"
+          "url": "audio/en/the-book-which-tells-the-truth/c6.opus?v=a2eccbe2c7fd"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/en/the-book-which-tells-the-truth/c6.mp3?v=a7b3892541f6"
+          "url": "audio/en/the-book-which-tells-the-truth/c6.mp3?v=9d93ccdd60da"
         }
       ],
+      "ambient_url": "audio/en/the-book-which-tells-the-truth/c6.ambient.opus?v=0d2e4b4d8ecb",
       "title": "The New Commandments",
-      "ambient_url": "audio/en/the-book-which-tells-the-truth/c6.ambient.opus?v=0d2e4b4d8ecb"
+      "cites": {
+        "audio_url": "audio/en/the-book-which-tells-the-truth/c6.cites.mp3?v=c689853afa7f",
+        "timing_url": "audio/en/the-book-which-tells-the-truth/c6.cites.timing.json",
+        "duration_seconds": 1014.103,
+        "paragraph_count": 27,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/en/the-book-which-tells-the-truth/c6.cites.opus?v=b9daa7c33fd6"
+          },
+          {
+            "type": "audio/mpeg",
+            "url": "audio/en/the-book-which-tells-the-truth/c6.cites.mp3?v=c689853afa7f"
+          }
+        ]
+      }
     },
     {
       "n": 7,
-      "audio_url": "audio/en/the-book-which-tells-the-truth/c7.mp3?v=64ebf25a9dec",
+      "audio_url": "audio/en/the-book-which-tells-the-truth/c7.mp3?v=c5032fde0759",
       "timing_url": "audio/en/the-book-which-tells-the-truth/c7.timing.json",
-      "duration_seconds": 1625.877,
+      "duration_seconds": 1615.129,
       "paragraph_count": 83,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/en/the-book-which-tells-the-truth/c7.opus?v=aee18569a586"
+          "url": "audio/en/the-book-which-tells-the-truth/c7.opus?v=83ae3da20a70"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/en/the-book-which-tells-the-truth/c7.mp3?v=64ebf25a9dec"
+          "url": "audio/en/the-book-which-tells-the-truth/c7.mp3?v=c5032fde0759"
         }
       ],
-      "title": "The Elohim",
-      "ambient_url": "audio/en/the-book-which-tells-the-truth/c7.ambient.opus?v=11d41bf5b695"
+      "ambient_url": "audio/en/the-book-which-tells-the-truth/c7.ambient.opus?v=11d41bf5b695",
+      "title": "The Elohim"
     }
   ]
 }
