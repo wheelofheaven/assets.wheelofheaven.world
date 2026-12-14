@@ -6,124 +6,196 @@
   "chapters": [
     {
       "n": 1,
-      "audio_url": "audio/ko/the-book-which-tells-the-truth/c1.mp3?v=4863203808f1",
+      "audio_url": "audio/ko/the-book-which-tells-the-truth/c1.mp3?v=1b237eca5efe",
       "timing_url": "audio/ko/the-book-which-tells-the-truth/c1.timing.json",
-      "duration_seconds": 970.828,
+      "duration_seconds": 965.968,
       "paragraph_count": 65,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ko/the-book-which-tells-the-truth/c1.opus?v=5acf11daee75"
+          "url": "audio/ko/the-book-which-tells-the-truth/c1.opus?v=7a97cfa00e15"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/ko/the-book-which-tells-the-truth/c1.mp3?v=4863203808f1"
+          "url": "audio/ko/the-book-which-tells-the-truth/c1.mp3?v=1b237eca5efe"
         }
       ],
-      "title": "만남",
-      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c1.ambient.opus?v=61a1ed9685ca"
+      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c1.ambient.opus?v=61a1ed9685ca",
+      "title": "만남"
     },
     {
       "n": 2,
-      "audio_url": "audio/ko/the-book-which-tells-the-truth/c2.mp3?v=a930cd7b3bb3",
+      "audio_url": "audio/ko/the-book-which-tells-the-truth/c2.mp3?v=d9718eb07787",
       "timing_url": "audio/ko/the-book-which-tells-the-truth/c2.timing.json",
-      "duration_seconds": 1495.724,
-      "paragraph_count": 91,
+      "duration_seconds": 1509.186,
+      "paragraph_count": 90,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ko/the-book-which-tells-the-truth/c2.opus?v=cd729731d929"
+          "url": "audio/ko/the-book-which-tells-the-truth/c2.opus?v=82f5db587b70"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/ko/the-book-which-tells-the-truth/c2.mp3?v=a930cd7b3bb3"
+          "url": "audio/ko/the-book-which-tells-the-truth/c2.mp3?v=d9718eb07787"
         }
       ],
+      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c2.ambient.opus?v=0df285bf7042",
       "title": "진실",
-      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c2.ambient.opus?v=0df285bf7042"
+      "cites": {
+        "audio_url": "audio/ko/the-book-which-tells-the-truth/c2.cites.mp3?v=b8772653e8b5",
+        "timing_url": "audio/ko/the-book-which-tells-the-truth/c2.cites.timing.json",
+        "duration_seconds": 1599.269,
+        "paragraph_count": 90,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ko/the-book-which-tells-the-truth/c2.cites.opus?v=0f5ce1884fa2"
+          },
+          {
+            "type": "audio/mpeg",
+            "url": "audio/ko/the-book-which-tells-the-truth/c2.cites.mp3?v=b8772653e8b5"
+          }
+        ]
+      }
     },
     {
       "n": 3,
-      "audio_url": "audio/ko/the-book-which-tells-the-truth/c3.opus?v=b776c0130b3d",
+      "audio_url": "audio/ko/the-book-which-tells-the-truth/c3.opus?v=89df4540a260",
       "timing_url": "audio/ko/the-book-which-tells-the-truth/c3.timing.json",
-      "duration_seconds": 3505.773,
-      "paragraph_count": 298,
+      "duration_seconds": 3480.789,
+      "paragraph_count": 290,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ko/the-book-which-tells-the-truth/c3.opus?v=b776c0130b3d"
+          "url": "audio/ko/the-book-which-tells-the-truth/c3.opus?v=89df4540a260"
         }
       ],
+      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c3.ambient.opus?v=cab801d5a072",
       "title": "택함받은 자들에 대한 감시",
-      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c3.ambient.opus?v=cab801d5a072"
+      "cites": {
+        "audio_url": "audio/ko/the-book-which-tells-the-truth/c3.cites.opus?v=db0caf30c36e",
+        "timing_url": "audio/ko/the-book-which-tells-the-truth/c3.cites.timing.json",
+        "duration_seconds": 3810.316,
+        "paragraph_count": 290,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ko/the-book-which-tells-the-truth/c3.cites.opus?v=db0caf30c36e"
+          }
+        ]
+      }
     },
     {
       "n": 4,
-      "audio_url": "audio/ko/the-book-which-tells-the-truth/c4.mp3?v=ccb8f0ca8530",
+      "audio_url": "audio/ko/the-book-which-tells-the-truth/c4.mp3?v=0cf02506f44e",
       "timing_url": "audio/ko/the-book-which-tells-the-truth/c4.timing.json",
-      "duration_seconds": 1315.848,
-      "paragraph_count": 118,
+      "duration_seconds": 1332.208,
+      "paragraph_count": 115,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ko/the-book-which-tells-the-truth/c4.opus?v=92dc3bbc9fff"
+          "url": "audio/ko/the-book-which-tells-the-truth/c4.opus?v=084fe5ba93f3"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/ko/the-book-which-tells-the-truth/c4.mp3?v=ccb8f0ca8530"
+          "url": "audio/ko/the-book-which-tells-the-truth/c4.mp3?v=0cf02506f44e"
         }
       ],
+      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c4.ambient.opus?v=1f3193cb5a7b",
       "title": "그리스도의 유용성",
-      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c4.ambient.opus?v=1f3193cb5a7b"
+      "cites": {
+        "audio_url": "audio/ko/the-book-which-tells-the-truth/c4.cites.mp3?v=30c7ce67644e",
+        "timing_url": "audio/ko/the-book-which-tells-the-truth/c4.cites.timing.json",
+        "duration_seconds": 1436.625,
+        "paragraph_count": 115,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ko/the-book-which-tells-the-truth/c4.cites.opus?v=2300fc3c5752"
+          },
+          {
+            "type": "audio/mpeg",
+            "url": "audio/ko/the-book-which-tells-the-truth/c4.cites.mp3?v=30c7ce67644e"
+          }
+        ]
+      }
     },
     {
       "n": 5,
-      "audio_url": "audio/ko/the-book-which-tells-the-truth/c5.opus?v=9484ae9604c6",
+      "audio_url": "audio/ko/the-book-which-tells-the-truth/c5.opus?v=694868a2691a",
       "timing_url": "audio/ko/the-book-which-tells-the-truth/c5.timing.json",
-      "duration_seconds": 1661.304,
-      "paragraph_count": 67,
+      "duration_seconds": 1666.779,
+      "paragraph_count": 62,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ko/the-book-which-tells-the-truth/c5.opus?v=9484ae9604c6"
+          "url": "audio/ko/the-book-which-tells-the-truth/c5.opus?v=694868a2691a"
         }
       ],
+      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c5.ambient.opus?v=3899cbadfe56",
       "title": "세상의 종말",
-      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c5.ambient.opus?v=3899cbadfe56"
+      "cites": {
+        "audio_url": "audio/ko/the-book-which-tells-the-truth/c5.cites.opus?v=ca9d6d0b17db",
+        "timing_url": "audio/ko/the-book-which-tells-the-truth/c5.cites.timing.json",
+        "duration_seconds": 1715.14,
+        "paragraph_count": 62,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ko/the-book-which-tells-the-truth/c5.cites.opus?v=ca9d6d0b17db"
+          }
+        ]
+      }
     },
     {
       "n": 6,
-      "audio_url": "audio/ko/the-book-which-tells-the-truth/c6.mp3?v=fed80e10daf6",
+      "audio_url": "audio/ko/the-book-which-tells-the-truth/c6.mp3?v=737a0eca6956",
       "timing_url": "audio/ko/the-book-which-tells-the-truth/c6.timing.json",
-      "duration_seconds": 1059.265,
-      "paragraph_count": 29,
+      "duration_seconds": 1066.373,
+      "paragraph_count": 27,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ko/the-book-which-tells-the-truth/c6.opus?v=cdfb94d79f8a"
+          "url": "audio/ko/the-book-which-tells-the-truth/c6.opus?v=6234c9bf98c7"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/ko/the-book-which-tells-the-truth/c6.mp3?v=fed80e10daf6"
+          "url": "audio/ko/the-book-which-tells-the-truth/c6.mp3?v=737a0eca6956"
         }
       ],
+      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c6.ambient.opus?v=47f0a72bde79",
       "title": "새 계명",
-      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c6.ambient.opus?v=47f0a72bde79"
+      "cites": {
+        "audio_url": "audio/ko/the-book-which-tells-the-truth/c6.cites.mp3?v=70ae8e3fd98d",
+        "timing_url": "audio/ko/the-book-which-tells-the-truth/c6.cites.timing.json",
+        "duration_seconds": 1070.675,
+        "paragraph_count": 27,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ko/the-book-which-tells-the-truth/c6.cites.opus?v=743b921bb1ea"
+          },
+          {
+            "type": "audio/mpeg",
+            "url": "audio/ko/the-book-which-tells-the-truth/c6.cites.mp3?v=70ae8e3fd98d"
+          }
+        ]
+      }
     },
     {
       "n": 7,
-      "audio_url": "audio/ko/the-book-which-tells-the-truth/c7.opus?v=2496e41ea101",
+      "audio_url": "audio/ko/the-book-which-tells-the-truth/c7.opus?v=468af46b9f82",
       "timing_url": "audio/ko/the-book-which-tells-the-truth/c7.timing.json",
-      "duration_seconds": 1786.634,
+      "duration_seconds": 1796.251,
       "paragraph_count": 83,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ko/the-book-which-tells-the-truth/c7.opus?v=2496e41ea101"
+          "url": "audio/ko/the-book-which-tells-the-truth/c7.opus?v=468af46b9f82"
         }
       ],
-      "title": "엘로힘",
-      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c7.ambient.opus?v=e0531ca261df"
+      "ambient_url": "audio/ko/the-book-which-tells-the-truth/c7.ambient.opus?v=e0531ca261df",
+      "title": "엘로힘"
     }
   ]
 }

@@ -6,48 +6,72 @@
   "chapters": [
     {
       "n": 1,
-      "audio_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c1.opus?v=993619d31296",
+      "audio_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c1.opus?v=6fc53762c7c7",
       "timing_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c1.timing.json",
-      "duration_seconds": 3113.129,
+      "duration_seconds": 3132.146,
       "paragraph_count": 78,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ru/extraterrestrials-took-me-to-their-planet/c1.opus?v=993619d31296"
+          "url": "audio/ru/extraterrestrials-took-me-to-their-planet/c1.opus?v=6fc53762c7c7"
         }
       ],
-      "title": "Моя жизнь до первой встречи",
-      "ambient_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c1.ambient.opus?v=4f18927d1b31"
+      "ambient_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c1.ambient.opus?v=4f18927d1b31",
+      "title": "Моя жизнь до первой встречи"
     },
     {
       "n": 2,
-      "audio_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c2.opus?v=ca66fe00fdac",
+      "audio_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c2.opus?v=b3d06462ffaf",
       "timing_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c2.timing.json",
-      "duration_seconds": 5032.748,
-      "paragraph_count": 132,
+      "duration_seconds": 5066.434,
+      "paragraph_count": 131,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ru/extraterrestrials-took-me-to-their-planet/c2.opus?v=ca66fe00fdac"
+          "url": "audio/ru/extraterrestrials-took-me-to-their-planet/c2.opus?v=b3d06462ffaf"
         }
       ],
+      "ambient_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c2.ambient.opus?v=ec777a149d6e",
       "title": "Вторая встреча",
-      "ambient_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c2.ambient.opus?v=ec777a149d6e"
+      "cites": {
+        "audio_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c2.cites.opus?v=c27ce5970006",
+        "timing_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c2.cites.timing.json",
+        "duration_seconds": 5080.454,
+        "paragraph_count": 131,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ru/extraterrestrials-took-me-to-their-planet/c2.cites.opus?v=c27ce5970006"
+          }
+        ]
+      }
     },
     {
       "n": 3,
-      "audio_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c3.opus?v=488547adf238",
+      "audio_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c3.opus?v=1e25b33c3151",
       "timing_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c3.timing.json",
-      "duration_seconds": 5556.518,
+      "duration_seconds": 6461.618,
       "paragraph_count": 264,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/ru/extraterrestrials-took-me-to-their-planet/c3.opus?v=488547adf238"
+          "url": "audio/ru/extraterrestrials-took-me-to-their-planet/c3.opus?v=1e25b33c3151"
         }
       ],
+      "ambient_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c3.ambient.opus?v=a1760575e6ea",
       "title": "Ключи",
-      "ambient_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c3.ambient.opus?v=a1760575e6ea"
+      "cites": {
+        "audio_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c3.cites.opus?v=12d151383c2a",
+        "timing_url": "audio/ru/extraterrestrials-took-me-to-their-planet/c3.cites.timing.json",
+        "duration_seconds": 6470.096,
+        "paragraph_count": 264,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/ru/extraterrestrials-took-me-to-their-planet/c3.cites.opus?v=12d151383c2a"
+          }
+        ]
+      }
     }
   ]
 }
