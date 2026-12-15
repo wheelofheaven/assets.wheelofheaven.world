@@ -6,52 +6,52 @@
   "chapters": [
     {
       "n": 2,
-      "audio_url": "audio/en/lets-welcome-the-extraterrestrials/c2.opus?v=da0e9ee961dc",
+      "audio_url": "audio/en/lets-welcome-the-extraterrestrials/c2.opus?v=4727bc66f305",
       "timing_url": "audio/en/lets-welcome-the-extraterrestrials/c2.timing.json",
-      "duration_seconds": 4465.929,
+      "duration_seconds": 4427.146,
       "paragraph_count": 168,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/en/lets-welcome-the-extraterrestrials/c2.opus?v=da0e9ee961dc"
+          "url": "audio/en/lets-welcome-the-extraterrestrials/c2.opus?v=4727bc66f305"
         }
       ],
       "title": "The New Revelations",
       "cites": {
-        "audio_url": "audio/en/lets-welcome-the-extraterrestrials/c2.cites.opus?v=2f3e22e3ca49",
+        "audio_url": "audio/en/lets-welcome-the-extraterrestrials/c2.cites.opus?v=52ff483ce42b",
         "timing_url": "audio/en/lets-welcome-the-extraterrestrials/c2.cites.timing.json",
-        "duration_seconds": 4575.053,
+        "duration_seconds": 4536.269,
         "paragraph_count": 168,
         "formats": [
           {
             "type": "audio/ogg; codecs=opus",
-            "url": "audio/en/lets-welcome-the-extraterrestrials/c2.cites.opus?v=2f3e22e3ca49"
+            "url": "audio/en/lets-welcome-the-extraterrestrials/c2.cites.opus?v=52ff483ce42b"
           }
         ]
       }
     },
     {
       "n": 3,
-      "audio_url": "audio/en/lets-welcome-the-extraterrestrials/c3.opus?v=1d5e974cc222",
+      "audio_url": "audio/en/lets-welcome-the-extraterrestrials/c3.opus?v=75ba23a8f920",
       "timing_url": "audio/en/lets-welcome-the-extraterrestrials/c3.timing.json",
-      "duration_seconds": 2623.183,
+      "duration_seconds": 2620.16,
       "paragraph_count": 86,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/en/lets-welcome-the-extraterrestrials/c3.opus?v=1d5e974cc222"
+          "url": "audio/en/lets-welcome-the-extraterrestrials/c3.opus?v=75ba23a8f920"
         }
       ],
       "title": "An Atheist Religion",
       "cites": {
-        "audio_url": "audio/en/lets-welcome-the-extraterrestrials/c3.cites.opus?v=b608c6f384b2",
+        "audio_url": "audio/en/lets-welcome-the-extraterrestrials/c3.cites.opus?v=b65de9ef8b43",
         "timing_url": "audio/en/lets-welcome-the-extraterrestrials/c3.cites.timing.json",
-        "duration_seconds": 2625.884,
+        "duration_seconds": 2622.861,
         "paragraph_count": 86,
         "formats": [
           {
             "type": "audio/ogg; codecs=opus",
-            "url": "audio/en/lets-welcome-the-extraterrestrials/c3.cites.opus?v=b608c6f384b2"
+            "url": "audio/en/lets-welcome-the-extraterrestrials/c3.cites.opus?v=b65de9ef8b43"
           }
         ]
       }
