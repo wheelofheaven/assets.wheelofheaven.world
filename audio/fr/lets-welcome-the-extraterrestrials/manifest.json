@@ -6,31 +6,55 @@
   "chapters": [
     {
       "n": 2,
-      "audio_url": "audio/fr/lets-welcome-the-extraterrestrials/c2.opus?v=33223b576532",
+      "audio_url": "audio/fr/lets-welcome-the-extraterrestrials/c2.opus?v=02af4e68a669",
       "timing_url": "audio/fr/lets-welcome-the-extraterrestrials/c2.timing.json",
-      "duration_seconds": 4560.695,
-      "paragraph_count": 203,
+      "duration_seconds": 4560.339,
+      "paragraph_count": 168,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/fr/lets-welcome-the-extraterrestrials/c2.opus?v=33223b576532"
+          "url": "audio/fr/lets-welcome-the-extraterrestrials/c2.opus?v=02af4e68a669"
         }
       ],
-      "title": "Nouvelles Révélations"
+      "title": "Nouvelles Révélations",
+      "cites": {
+        "audio_url": "audio/fr/lets-welcome-the-extraterrestrials/c2.cites.opus?v=e3ae55f9f738",
+        "timing_url": "audio/fr/lets-welcome-the-extraterrestrials/c2.cites.timing.json",
+        "duration_seconds": 4682.847,
+        "paragraph_count": 168,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/fr/lets-welcome-the-extraterrestrials/c2.cites.opus?v=e3ae55f9f738"
+          }
+        ]
+      }
     },
     {
       "n": 3,
-      "audio_url": "audio/fr/lets-welcome-the-extraterrestrials/c3.opus?v=13d20c79c605",
+      "audio_url": "audio/fr/lets-welcome-the-extraterrestrials/c3.opus?v=d188743ee4bb",
       "timing_url": "audio/fr/lets-welcome-the-extraterrestrials/c3.timing.json",
       "duration_seconds": 2705.788,
       "paragraph_count": 85,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/fr/lets-welcome-the-extraterrestrials/c3.opus?v=13d20c79c605"
+          "url": "audio/fr/lets-welcome-the-extraterrestrials/c3.opus?v=d188743ee4bb"
         }
       ],
-      "title": "Une Religion Athée"
+      "title": "Une Religion Athée",
+      "cites": {
+        "audio_url": "audio/fr/lets-welcome-the-extraterrestrials/c3.cites.opus?v=6df59b409dfa",
+        "timing_url": "audio/fr/lets-welcome-the-extraterrestrials/c3.cites.timing.json",
+        "duration_seconds": 2708.767,
+        "paragraph_count": 85,
+        "formats": [
+          {
+            "type": "audio/ogg; codecs=opus",
+            "url": "audio/fr/lets-welcome-the-extraterrestrials/c3.cites.opus?v=6df59b409dfa"
+          }
+        ]
+      }
     }
   ]
 }
