@@ -6,81 +6,81 @@
   "chapters": [
     {
       "n": 1,
-      "audio_url": "audio/zh/the-book-which-tells-the-truth/c1.mp3?v=e905c2cf9b57",
+      "audio_url": "audio/zh/the-book-which-tells-the-truth/c1.mp3?v=f94637b8d14f",
       "timing_url": "audio/zh/the-book-which-tells-the-truth/c1.timing.json",
-      "duration_seconds": 859.428,
+      "duration_seconds": 858.906,
       "paragraph_count": 65,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/zh/the-book-which-tells-the-truth/c1.opus?v=a5f8ad57aa57"
+          "url": "audio/zh/the-book-which-tells-the-truth/c1.opus?v=b1758652795b"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/zh/the-book-which-tells-the-truth/c1.mp3?v=e905c2cf9b57"
+          "url": "audio/zh/the-book-which-tells-the-truth/c1.mp3?v=f94637b8d14f"
         }
       ],
-      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c1.ambient.opus?v=1397fcfe73a2",
+      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c1.ambient.opus?v=a40a7f7df252",
       "title": "相遇"
     },
     {
       "n": 2,
-      "audio_url": "audio/zh/the-book-which-tells-the-truth/c2.mp3?v=f7149035dc4d",
+      "audio_url": "audio/zh/the-book-which-tells-the-truth/c2.mp3?v=c3e9a7effa28",
       "timing_url": "audio/zh/the-book-which-tells-the-truth/c2.timing.json",
-      "duration_seconds": 1465.257,
+      "duration_seconds": 1465.346,
       "paragraph_count": 90,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/zh/the-book-which-tells-the-truth/c2.opus?v=8828c07f4058"
+          "url": "audio/zh/the-book-which-tells-the-truth/c2.opus?v=762e409d674f"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/zh/the-book-which-tells-the-truth/c2.mp3?v=f7149035dc4d"
+          "url": "audio/zh/the-book-which-tells-the-truth/c2.mp3?v=c3e9a7effa28"
         }
       ],
-      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c2.ambient.opus?v=ca8b84728828",
+      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c2.ambient.opus?v=67820f1f41a4",
       "title": "真实",
       "cites": {
-        "audio_url": "audio/zh/the-book-which-tells-the-truth/c2.cites.mp3?v=2e4c54cd940a",
+        "audio_url": "audio/zh/the-book-which-tells-the-truth/c2.cites.mp3?v=adcc0725d09e",
         "timing_url": "audio/zh/the-book-which-tells-the-truth/c2.cites.timing.json",
-        "duration_seconds": 1579.453,
+        "duration_seconds": 1579.541,
         "paragraph_count": 90,
         "formats": [
           {
             "type": "audio/ogg; codecs=opus",
-            "url": "audio/zh/the-book-which-tells-the-truth/c2.cites.opus?v=99edffb102ae"
+            "url": "audio/zh/the-book-which-tells-the-truth/c2.cites.opus?v=7d1ea384a6ad"
           },
           {
             "type": "audio/mpeg",
-            "url": "audio/zh/the-book-which-tells-the-truth/c2.cites.mp3?v=2e4c54cd940a"
+            "url": "audio/zh/the-book-which-tells-the-truth/c2.cites.mp3?v=adcc0725d09e"
           }
         ]
       }
     },
     {
       "n": 3,
-      "audio_url": "audio/zh/the-book-which-tells-the-truth/c3.opus?v=a48cd734b0c3",
+      "audio_url": "audio/zh/the-book-which-tells-the-truth/c3.opus?v=cd02bf9d0e30",
       "timing_url": "audio/zh/the-book-which-tells-the-truth/c3.timing.json",
-      "duration_seconds": 3190.897,
+      "duration_seconds": 3189.176,
       "paragraph_count": 290,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/zh/the-book-which-tells-the-truth/c3.opus?v=a48cd734b0c3"
+          "url": "audio/zh/the-book-which-tells-the-truth/c3.opus?v=cd02bf9d0e30"
         }
       ],
-      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c3.ambient.opus?v=ef5b182f96ab",
+      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c3.ambient.opus?v=e6368858fc53",
       "title": "对选民的监视",
       "cites": {
-        "audio_url": "audio/zh/the-book-which-tells-the-truth/c3.cites.opus?v=bd9c0ea3e058",
+        "audio_url": "audio/zh/the-book-which-tells-the-truth/c3.cites.opus?v=3a30cd83b3c2",
         "timing_url": "audio/zh/the-book-which-tells-the-truth/c3.cites.timing.json",
-        "duration_seconds": 3597.159,
+        "duration_seconds": 3595.438,
         "paragraph_count": 290,
         "formats": [
           {
             "type": "audio/ogg; codecs=opus",
-            "url": "audio/zh/the-book-which-tells-the-truth/c3.cites.opus?v=bd9c0ea3e058"
+            "url": "audio/zh/the-book-which-tells-the-truth/c3.cites.opus?v=3a30cd83b3c2"
           }
         ]
       }
@@ -101,7 +101,7 @@
           "url": "audio/zh/the-book-which-tells-the-truth/c4.mp3?v=c0575d6d3bec"
         }
       ],
-      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c4.ambient.opus?v=6a3e047890a7",
+      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c4.ambient.opus?v=0acde4eb8186",
       "title": "基督的用处",
       "cites": {
         "audio_url": "audio/zh/the-book-which-tells-the-truth/c4.cites.mp3?v=6e06da26490a",
@@ -122,35 +122,35 @@
     },
     {
       "n": 5,
-      "audio_url": "audio/zh/the-book-which-tells-the-truth/c5.mp3?v=0ba75abd8ce7",
+      "audio_url": "audio/zh/the-book-which-tells-the-truth/c5.mp3?v=5b95a6855762",
       "timing_url": "audio/zh/the-book-which-tells-the-truth/c5.timing.json",
-      "duration_seconds": 1480.637,
+      "duration_seconds": 1479.065,
       "paragraph_count": 62,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/zh/the-book-which-tells-the-truth/c5.opus?v=848ceed1cfbe"
+          "url": "audio/zh/the-book-which-tells-the-truth/c5.opus?v=2e0e33f0e033"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/zh/the-book-which-tells-the-truth/c5.mp3?v=0ba75abd8ce7"
+          "url": "audio/zh/the-book-which-tells-the-truth/c5.mp3?v=5b95a6855762"
         }
       ],
-      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c5.ambient.opus?v=cc7818048a11",
+      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c5.ambient.opus?v=92431dcebf4b",
       "title": "世界末日",
       "cites": {
-        "audio_url": "audio/zh/the-book-which-tells-the-truth/c5.cites.mp3?v=6028d081a43d",
+        "audio_url": "audio/zh/the-book-which-tells-the-truth/c5.cites.mp3?v=88b6b138be2e",
         "timing_url": "audio/zh/the-book-which-tells-the-truth/c5.cites.timing.json",
-        "duration_seconds": 1547.076,
+        "duration_seconds": 1545.504,
         "paragraph_count": 62,
         "formats": [
           {
             "type": "audio/ogg; codecs=opus",
-            "url": "audio/zh/the-book-which-tells-the-truth/c5.cites.opus?v=dc2b60f6d2df"
+            "url": "audio/zh/the-book-which-tells-the-truth/c5.cites.opus?v=52886a4e50fb"
           },
           {
             "type": "audio/mpeg",
-            "url": "audio/zh/the-book-which-tells-the-truth/c5.cites.mp3?v=6028d081a43d"
+            "url": "audio/zh/the-book-which-tells-the-truth/c5.cites.mp3?v=88b6b138be2e"
           }
         ]
       }
@@ -171,7 +171,7 @@
           "url": "audio/zh/the-book-which-tells-the-truth/c6.mp3?v=c639549d9f84"
         }
       ],
-      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c6.ambient.opus?v=11ab1a1e82c2",
+      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c6.ambient.opus?v=72d6dcd5de51",
       "title": "新的诫命",
       "cites": {
         "audio_url": "audio/zh/the-book-which-tells-the-truth/c6.cites.mp3?v=9ae471b6e14f",
@@ -192,22 +192,22 @@
     },
     {
       "n": 7,
-      "audio_url": "audio/zh/the-book-which-tells-the-truth/c7.mp3?v=90e55c658bc2",
+      "audio_url": "audio/zh/the-book-which-tells-the-truth/c7.mp3?v=9669ba16730b",
       "timing_url": "audio/zh/the-book-which-tells-the-truth/c7.timing.json",
-      "duration_seconds": 1593.003,
+      "duration_seconds": 1593.782,
       "paragraph_count": 83,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/zh/the-book-which-tells-the-truth/c7.opus?v=ac22256b2aca"
+          "url": "audio/zh/the-book-which-tells-the-truth/c7.opus?v=b48860b7ec1e"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/zh/the-book-which-tells-the-truth/c7.mp3?v=90e55c658bc2"
+          "url": "audio/zh/the-book-which-tells-the-truth/c7.mp3?v=9669ba16730b"
         }
       ],
-      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c7.ambient.opus?v=6eda2a7f0112",
-      "title": "埃洛希姆"
+      "ambient_url": "audio/zh/the-book-which-tells-the-truth/c7.ambient.opus?v=384ef28e011a",
+      "title": "耶洛因"
     }
   ]
 }

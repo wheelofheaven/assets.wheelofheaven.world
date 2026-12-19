@@ -6,69 +6,69 @@
   "chapters": [
     {
       "n": 1,
-      "audio_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c1.opus?v=654f2b43053c",
+      "audio_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c1.opus?v=194b2a08b03b",
       "timing_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c1.timing.json",
-      "duration_seconds": 2974.308,
+      "duration_seconds": 2974.744,
       "paragraph_count": 78,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/zh/extraterrestrials-took-me-to-their-planet/c1.opus?v=654f2b43053c"
+          "url": "audio/zh/extraterrestrials-took-me-to-their-planet/c1.opus?v=194b2a08b03b"
         }
       ],
-      "ambient_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c1.ambient.opus?v=9dfd3b2d9fdb",
+      "ambient_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c1.ambient.opus?v=9351e9360855",
       "title": "我的生平直至初次相遇"
     },
     {
       "n": 2,
-      "audio_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.opus?v=edec25b35370",
+      "audio_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.opus?v=ad031b4134cf",
       "timing_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.timing.json",
-      "duration_seconds": 4853.01,
+      "duration_seconds": 4839.84,
       "paragraph_count": 131,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.opus?v=edec25b35370"
+          "url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.opus?v=ad031b4134cf"
         }
       ],
-      "ambient_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.ambient.opus?v=98a733b14030",
+      "ambient_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.ambient.opus?v=64efa7d4080f",
       "title": "第二次相遇",
       "cites": {
-        "audio_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.cites.opus?v=db637380c528",
+        "audio_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.cites.opus?v=7b1ddd50a8e3",
         "timing_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.cites.timing.json",
-        "duration_seconds": 4864.124,
+        "duration_seconds": 4850.954,
         "paragraph_count": 131,
         "formats": [
           {
             "type": "audio/ogg; codecs=opus",
-            "url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.cites.opus?v=db637380c528"
+            "url": "audio/zh/extraterrestrials-took-me-to-their-planet/c2.cites.opus?v=7b1ddd50a8e3"
           }
         ]
       }
     },
     {
       "n": 3,
-      "audio_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.opus?v=1031cc4bedd0",
+      "audio_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.opus?v=aeaf259478ff",
       "timing_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.timing.json",
-      "duration_seconds": 6133.229,
+      "duration_seconds": 6120.059,
       "paragraph_count": 264,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.opus?v=1031cc4bedd0"
+          "url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.opus?v=aeaf259478ff"
         }
       ],
-      "ambient_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.ambient.opus?v=62bc096ab792",
+      "ambient_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.ambient.opus?v=66a9cbe87c48",
       "title": "钥匙",
       "cites": {
-        "audio_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.cites.opus?v=074caa8a572e",
+        "audio_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.cites.opus?v=58b8bdd5743b",
         "timing_url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.cites.timing.json",
-        "duration_seconds": 6139.698,
+        "duration_seconds": 6126.528,
         "paragraph_count": 264,
         "formats": [
           {
             "type": "audio/ogg; codecs=opus",
-            "url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.cites.opus?v=074caa8a572e"
+            "url": "audio/zh/extraterrestrials-took-me-to-their-planet/c3.cites.opus?v=58b8bdd5743b"
           }
         ]
       }

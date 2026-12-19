@@ -6,21 +6,21 @@
   "chapters": [
     {
       "n": 1,
-      "audio_url": "audio/he/the-book-which-tells-the-truth/c1.mp3?v=71a4890ddee3",
+      "audio_url": "audio/he/the-book-which-tells-the-truth/c1.mp3?v=9d315d76543c",
       "timing_url": "audio/he/the-book-which-tells-the-truth/c1.timing.json",
-      "duration_seconds": 736.94,
+      "duration_seconds": 734.54,
       "paragraph_count": 65,
       "formats": [
         {
           "type": "audio/ogg; codecs=opus",
-          "url": "audio/he/the-book-which-tells-the-truth/c1.opus?v=e61d1af0f389"
+          "url": "audio/he/the-book-which-tells-the-truth/c1.opus?v=8a3c00ddb075"
         },
         {
           "type": "audio/mpeg",
-          "url": "audio/he/the-book-which-tells-the-truth/c1.mp3?v=71a4890ddee3"
+          "url": "audio/he/the-book-which-tells-the-truth/c1.mp3?v=9d315d76543c"
         }
       ],
-      "ambient_url": "audio/he/the-book-which-tells-the-truth/c1.ambient.opus?v=996709ef3344",
+      "ambient_url": "audio/he/the-book-which-tells-the-truth/c1.ambient.opus?v=929e6c8ee2c5",
       "title": "המפגש"
     },
     {
@@ -39,7 +39,7 @@
           "url": "audio/he/the-book-which-tells-the-truth/c2.mp3?v=395d436ab86f"
         }
       ],
-      "ambient_url": "audio/he/the-book-which-tells-the-truth/c2.ambient.opus?v=2c1bdb84af65",
+      "ambient_url": "audio/he/the-book-which-tells-the-truth/c2.ambient.opus?v=42cac48c10c2",
       "title": "האמת",
       "cites": {
         "audio_url": "audio/he/the-book-which-tells-the-truth/c2.cites.mp3?v=3b97d977eff3",
@@ -70,7 +70,7 @@
           "url": "audio/he/the-book-which-tells-the-truth/c3.opus?v=8c85edcea5d5"
         }
       ],
-      "ambient_url": "audio/he/the-book-which-tells-the-truth/c3.ambient.opus?v=8f2119934566",
+      "ambient_url": "audio/he/the-book-which-tells-the-truth/c3.ambient.opus?v=baf6e87f7316",
       "title": "ההשגחה על הנבחרים",
       "cites": {
         "audio_url": "audio/he/the-book-which-tells-the-truth/c3.cites.opus?v=51489c712a82",
@@ -101,7 +101,7 @@
           "url": "audio/he/the-book-which-tells-the-truth/c4.mp3?v=46d32a18c9ba"
         }
       ],
-      "ambient_url": "audio/he/the-book-which-tells-the-truth/c4.ambient.opus?v=4421249c5d79",
+      "ambient_url": "audio/he/the-book-which-tells-the-truth/c4.ambient.opus?v=7cc19c0c3962",
       "title": "תועלתו של המשיח",
       "cites": {
         "audio_url": "audio/he/the-book-which-tells-the-truth/c4.cites.mp3?v=0a98706a1bc6",
@@ -136,7 +136,7 @@
           "url": "audio/he/the-book-which-tells-the-truth/c5.mp3?v=f3c83f239e38"
         }
       ],
-      "ambient_url": "audio/he/the-book-which-tells-the-truth/c5.ambient.opus?v=c8227e52adf2",
+      "ambient_url": "audio/he/the-book-which-tells-the-truth/c5.ambient.opus?v=212002835162",
       "title": "קץ העולם",
       "cites": {
         "audio_url": "audio/he/the-book-which-tells-the-truth/c5.cites.mp3?v=e7bdd32cb9e0",
@@ -171,7 +171,7 @@
           "url": "audio/he/the-book-which-tells-the-truth/c6.mp3?v=8b5c22e3af2e"
         }
       ],
-      "ambient_url": "audio/he/the-book-which-tells-the-truth/c6.ambient.opus?v=1b6839f7b088",
+      "ambient_url": "audio/he/the-book-which-tells-the-truth/c6.ambient.opus?v=69be7bc6e36b",
       "title": "המצוות החדשות",
       "cites": {
         "audio_url": "audio/he/the-book-which-tells-the-truth/c6.cites.mp3?v=8ea277a2b907",
@@ -206,7 +206,7 @@
           "url": "audio/he/the-book-which-tells-the-truth/c7.mp3?v=23803cd7bac0"
         }
       ],
-      "ambient_url": "audio/he/the-book-which-tells-the-truth/c7.ambient.opus?v=8115d56e4876",
+      "ambient_url": "audio/he/the-book-which-tells-the-truth/c7.ambient.opus?v=7da90e2ca6ea",
       "title": "האלוהים"
     }
   ]
