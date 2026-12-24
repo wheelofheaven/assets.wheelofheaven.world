@@ -1,4 +1,11 @@
-# Wheel of Heaven Assets CDN
+<p align="center">
+  <a href="https://github.com/wheelofheaven/assets.wheelofheaven.world#readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+      <img alt="Wheel of Heaven assets: images, audio and video for every site" src=".github/assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
 Static asset hosting for the Wheel of Heaven project.
 
@@ -36,7 +43,7 @@ Reference assets directly in your HTML/CSS:
 <img src="https://assets.wheelofheaven.world/images/wiki/elohim-symbol.webp" alt="Elohim Symbol">
 
 <!-- Open Graph -->
-<meta property="og:image" content="https://assets.wheelofheaven.world/images/og/default.jpg">
+<meta property="og:image" content="https://assets.wheelofheaven.world/images/og/de/articles/index.jpg">
 
 <!-- Font -->
 @font-face {
